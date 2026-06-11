@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Start a Project | BVM Digital, Accra Ghana</title>
+  <meta name="description" content="Start a project with BVM Digital. Book a strategy call, run the free Ghana Business Score audit, or message us directly on WhatsApp. Digital infrastructure for serious African businesses."/>
+  <meta property="og:title" content="Start a Project with BVM Digital"/>
+  <meta property="og:description" content="Tell us about your business. We will identify whether your next move is presence, visibility, automation, or all three, and show you what it is worth."/>
+  <meta name="robots" content="index, follow"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "mainEntity": {
+      "@type": "ProfessionalService",
+      "name": "BVM Digital",
+      "telephone": "+233XXXXXXXXX",
+      "address": {"@type": "PostalAddress", "addressLocality": "Accra", "addressCountry": "GH"},
+      "contactPoint": {"@type": "ContactPoint", "contactType": "Business Enquiry", "availableLanguage": "English"}
+    }
+  }
+  </script>
+  <style>
+    :root {
+      --black:#06070a; --ink:#0f1015; --paper:#f8f6ef; --paper2:#fffdf8;
+      --muted:#6b7078; --line:#e7e4dd;
+      --red:#ff2635; --orange:#ff7b1a; --yellow:#ffd21c;
+      --grad:linear-gradient(100deg,#ffd21c,#ff7b1a,#ff2635);
+    }
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{background:var(--paper2);color:var(--ink);font-family:"Instrument Sans",system-ui,-apple-system,sans-serif;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+    a{text-decoration:none;color:inherit}
+
+    /* NAV */
+    .nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:20px 0;transition:background .3s,border-color .3s}
+    .nav.scrolled{background:rgba(6,7,10,.9);backdrop-filter:blur(20px);border-bottom:1px solid rgba(255,255,255,.07)}
+    .nav-inner{max-width:1280px;margin:0 auto;padding:0 32px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:12px;flex-shrink:0}
+    .brand-text strong{display:block;font:700 24px/1 "Space Grotesk",sans-serif;letter-spacing:.06em;color:#fff}
+    .brand-text span{display:block;font-size:9.5px;font-weight:700;letter-spacing:.46em;color:rgba(255,255,255,.45);text-transform:uppercase;margin-top:2px}
+    .nav-links{display:flex;align-items:center;gap:30px}
+    .nav-links a{font-size:13.5px;font-weight:600;color:rgba(255,255,255,.65);transition:color .2s}
+    .nav-links a:hover,.nav-links a.active{color:#fff}
+    .nav-cta{background:var(--grad);color:var(--black) !important;padding:10px 18px;border-radius:6px;font-weight:800 !important;font-size:13px !important;transition:opacity .2s,transform .2s !important}
+    .nav-cta:hover{opacity:.9;transform:translateY(-1px)}
+    .nav-toggle{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px;background:none;border:none}
+    .nav-toggle span{display:block;width:22px;height:2px;background:#fff;border-radius:2px}
+    .mobile-nav{display:none;position:fixed;inset:0;background:rgba(6,7,10,.97);backdrop-filter:blur(20px);z-index:99;flex-direction:column;align-items:center;justify-content:center;gap:28px}
+    .mobile-nav.open{display:flex}
+    .mobile-nav a{font:700 26px/1 "Space Grotesk",sans-serif;color:rgba(255,255,255,.7);letter-spacing:-.04em;transition:color .2s}
+    .mobile-nav a:hover{color:#fff}
+    .mobile-close{position:absolute;top:22px;right:26px;background:none;border:none;color:rgba(255,255,255,.5);font-size:26px;cursor:pointer;line-height:1}
+
+    /* PAGE */
+    .page-wrap{padding:120px 0 0;min-height:100vh}
+    .page-inner{max-width:1280px;margin:0 auto;padding:0 32px}
+    .breadcrumb{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:700;color:var(--muted);margin-bottom:48px;letter-spacing:.04em}
+    .breadcrumb a{color:var(--muted);transition:color .2s}
+    .breadcrumb a:hover{color:var(--ink)}
+    .breadcrumb span{color:#bbb}
+
+    /* MAIN LAYOUT */
+    .contact-layout{display:grid;grid-template-columns:1fr 400px;gap:72px;align-items:start;padding-bottom:100px}
+
+    /* LEFT — form */
+    .form-side h1{font:700 clamp(38px,5vw,68px)/.9 "Space Grotesk",sans-serif;letter-spacing:-.07em;margin-bottom:14px}
+    .form-side h1 span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .form-side p{color:var(--muted);font-size:16.5px;line-height:1.65;max-width:520px;margin-bottom:36px}
+
+    /* Form */
+    .contact-form{display:flex;flex-direction:column;gap:20px}
+    .form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    .field{display:flex;flex-direction:column;gap:6px}
+    .field label{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+    .field input,.field textarea,.field select{width:100%;padding:14px 16px;border:1px solid var(--line);border-radius:8px;background:var(--paper2);color:var(--ink);font-family:"Instrument Sans",sans-serif;font-size:15px;font-weight:500;transition:border-color .2s,box-shadow .2s;outline:none;-webkit-appearance:none;appearance:none}
+    .field input:focus,.field textarea:focus,.field select:focus{border-color:var(--orange);box-shadow:0 0 0 3px rgba(255,123,26,.1)}
+    .field input::placeholder,.field textarea::placeholder{color:#bbb;font-weight:400}
+    .field textarea{resize:vertical;min-height:100px;line-height:1.5}
+    .field select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%236b7078' stroke-width='2'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:40px;cursor:pointer}
+
+    /* Service selector */
+    .service-opts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+    .svc-opt{position:relative}
+    .svc-opt input[type=checkbox]{position:absolute;opacity:0;width:0;height:0}
+    .svc-opt label{display:flex;flex-direction:column;gap:4px;padding:14px;border:1.5px solid var(--line);border-radius:8px;cursor:pointer;transition:border-color .2s,background .2s}
+    .svc-opt label:hover{border-color:rgba(255,123,26,.35)}
+    .svc-opt input:checked + label{border-color:var(--orange);background:rgba(255,123,26,.05)}
+    .svc-opt-name{font-size:13px;font-weight:700;color:var(--ink)}
+    .svc-opt-desc{font-size:11.5px;color:var(--muted);line-height:1.3}
+
+    /* Budget selector */
+    .budget-opts{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+    .budget-opt{position:relative}
+    .budget-opt input[type=radio]{position:absolute;opacity:0;width:0;height:0}
+    .budget-opt label{display:block;padding:12px 16px;border:1.5px solid var(--line);border-radius:8px;cursor:pointer;transition:border-color .2s,background .2s;font-size:13.5px;font-weight:600;color:var(--ink)}
+    .budget-opt label:hover{border-color:rgba(255,123,26,.35)}
+    .budget-opt input:checked + label{border-color:var(--orange);background:rgba(255,123,26,.05)}
+
+    /* Submit */
+    .form-submit{display:flex;flex-direction:column;gap:12px}
+    .btn-submit{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:16px 24px;background:var(--grad);color:var(--black);font-weight:800;font-size:15.5px;border-radius:8px;border:none;cursor:pointer;transition:transform .2s,box-shadow .2s;box-shadow:0 10px 32px rgba(255,93,32,.26);font-family:"Instrument Sans",sans-serif;letter-spacing:-.01em}
+    .btn-submit:hover{transform:translateY(-2px);box-shadow:0 16px 44px rgba(255,93,32,.34)}
+    .form-note{font-size:12.5px;color:var(--muted);text-align:center;line-height:1.5}
+
+    /* RIGHT — sidebar */
+    .contact-sidebar{display:flex;flex-direction:column;gap:16px;position:sticky;top:120px}
+
+    .sidebar-card{border:1px solid var(--line);border-radius:14px;padding:24px;background:var(--paper2)}
+    .sidebar-card h3{font:700 17px/1.1 "Space Grotesk",sans-serif;letter-spacing:-.04em;margin-bottom:8px}
+    .sidebar-card p{color:var(--muted);font-size:14px;line-height:1.6;margin-bottom:16px}
+
+    .wa-card{background:var(--black);border-color:rgba(255,255,255,.08)}
+    .wa-card h3{color:#fff}
+    .wa-card p{color:rgba(255,255,255,.45)}
+    .btn-wa{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:13px 20px;background:#25D366;color:#fff;font-weight:800;font-size:14px;border-radius:8px;transition:opacity .2s;font-family:"Instrument Sans",sans-serif}
+    .btn-wa:hover{opacity:.9}
+
+    .audit-card{background:rgba(255,210,28,.05);border-color:rgba(255,210,28,.25)}
+    .audit-card h3{color:var(--ink)}
+    .audit-label{display:inline-block;padding:3px 10px;background:rgba(255,210,28,.15);border-radius:4px;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--orange);margin-bottom:10px}
+    .btn-audit{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:12px 20px;border:1.5px solid var(--orange);color:var(--orange);font-weight:800;font-size:14px;border-radius:8px;transition:background .2s,color .2s;font-family:"Instrument Sans",sans-serif;background:none;cursor:pointer}
+    .btn-audit:hover{background:var(--orange);color:var(--black)}
+
+    .info-card ul{list-style:none;display:flex;flex-direction:column;gap:10px}
+    .info-card ul li{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;color:var(--muted)}
+    .info-card ul li::before{content:'·';color:var(--orange);font-weight:800;flex-shrink:0}
+
+    /* SUCCESS STATE */
+    .success-msg{display:none;text-align:center;padding:60px 32px}
+    .success-msg.show{display:block}
+    .success-icon{width:64px;height:64px;border-radius:50%;background:var(--grad);display:grid;place-items:center;margin:0 auto 20px}
+    .success-icon svg{width:28px;height:28px;stroke:#000;stroke-width:2.5;fill:none}
+    .success-msg h2{font:700 28px/1.1 "Space Grotesk",sans-serif;letter-spacing:-.05em;margin-bottom:10px}
+    .success-msg p{color:var(--muted);font-size:16px;line-height:1.65;max-width:400px;margin:0 auto}
+
+    /* FOOTER */
+    .footer{background:var(--black);border-top:1px solid rgba(255,255,255,.06);padding:60px 0 28px}
+    .footer-wrap{max-width:1280px;margin:0 auto;padding:0 32px}
+    .footer-top{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:44px;margin-bottom:52px}
+    .footer-brand-copy{color:rgba(255,255,255,.34);font-size:13.5px;line-height:1.65;max-width:260px;margin-top:14px}
+    .footer-col h4{font-size:10.5px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.28);margin-bottom:16px}
+    .footer-col ul{list-style:none;display:flex;flex-direction:column;gap:11px}
+    .footer-col ul a{color:rgba(255,255,255,.5);font-size:13.5px;transition:color .2s}
+    .footer-col ul a:hover{color:#fff}
+    .footer-bottom{border-top:1px solid rgba(255,255,255,.06);padding-top:24px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+    .footer-bottom p{color:rgba(255,255,255,.22);font-size:12.5px}
+    .footer-legal{display:flex;gap:20px}
+    .footer-legal a{color:rgba(255,255,255,.22);font-size:12.5px;transition:color .2s}
+    .footer-legal a:hover{color:rgba(255,255,255,.6)}
+
+    @media(max-width:1024px){
+      .contact-layout{grid-template-columns:1fr}
+      .contact-sidebar{position:static}
+    }
+    @media(max-width:768px){
+      .nav-links{display:none}
+      .nav-toggle{display:flex}
+      .form-row{grid-template-columns:1fr}
+      .service-opts{grid-template-columns:1fr}
+      .budget-opts{grid-template-columns:1fr}
+      .footer-top{grid-template-columns:1fr 1fr}
+    }
+    @media(max-width:480px){
+      .page-inner,.footer-wrap{padding-left:20px;padding-right:20px}
+      .nav-inner{padding:0 20px}
+    }
+  </style>
+</head>
+<body>
+
+<div class="mobile-nav" id="mobileNav">
+  <button class="mobile-close" onclick="closeMobileNav()">✕</button>
+  <a href="index.html" onclick="closeMobileNav()">Home</a>
+  <a href="services-website-design.html" onclick="closeMobileNav()">Website Design</a>
+  <a href="services-seo-peo.html" onclick="closeMobileNav()">SEO &amp; PEO</a>
+  <a href="services-automation.html" onclick="closeMobileNav()">Automation</a>
+  <a href="pricing.html" onclick="closeMobileNav()">Pricing</a>
+  <a href="blog/index.html" onclick="closeMobileNav()">Blog</a>
+  <a href="about.html" onclick="closeMobileNav()">About</a>
+  <a href="contact.html" class="nav-cta" style="background:var(--grad);color:var(--black);padding:12px 20px;border-radius:6px;font-weight:800" onclick="closeMobileNav()">Start a Project</a>
+</div>
+
+<nav class="nav" id="mainNav">
+  <div class="nav-inner">
+    <a class="brand" href="index.html" aria-label="BVM Digital home">
+      <svg width="40" height="50" viewBox="0 0 88 108" fill="none" aria-hidden="true">
+        <defs><linearGradient id="lg1" x1="0" y1="0" x2="0" y2="108" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#ffd21c"/><stop offset="48%" stop-color="#ff7b1a"/><stop offset="100%" stop-color="#ff2635"/></linearGradient></defs>
+        <rect x="0" y="4" width="12" height="100" rx="1.5" fill="#ff2635"/>
+        <polyline points="20,8 74,36 20,58 68,82 20,104" stroke="url(#lg1)" stroke-width="11" stroke-linecap="square" stroke-linejoin="miter" fill="none"/>
+      </svg>
+      <span class="brand-text"><strong>BVM</strong><span>Digital</span></span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="services-website-design.html">Website Design</a>
+      <a href="services-seo-peo.html">SEO &amp; PEO</a>
+      <a href="services-automation.html">Automation</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="blog/index.html">Blog</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" class="nav-cta active">Start a Project</a>
+    </div>
+    <button class="nav-toggle" onclick="openMobileNav()" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<main class="page-wrap">
+  <div class="page-inner">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="index.html">BVM Digital</a>
+      <span aria-hidden="true">→</span>
+      <span aria-current="page">Start a Project</span>
+    </nav>
+
+    <div class="contact-layout">
+      <!-- FORM SIDE -->
+      <div class="form-side">
+        <h1>Tell us about<br>your <span>business.</span></h1>
+        <p>We will identify whether your next move is a website, visibility, automation, or all three, and show you what each one is worth in concrete numbers. A genuine conversation about your business.</p>
+
+        <!-- FORM -->
+        <form class="contact-form" id="contactForm" novalidate aria-label="Project enquiry form">
+          <div class="form-row">
+            <div class="field">
+              <label for="biz-name">What's your business called?</label>
+              <input type="text" id="biz-name" name="business_name" placeholder="Your business name" autocomplete="organization" required/>
+            </div>
+            <div class="field">
+              <label for="contact-name">Your name</label>
+              <input type="text" id="contact-name" name="contact_name" placeholder="Your name" autocomplete="name" required/>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="whatsapp">Your WhatsApp number</label>
+            <input type="tel" id="whatsapp" name="whatsapp" placeholder="e.g. +233 24 000 0000" autocomplete="tel" required/>
+          </div>
+
+          <div class="field">
+            <label for="biz-type">What do you sell or offer?</label>
+            <input type="text" id="biz-type" name="business_type" placeholder="e.g. accounting services, restaurant, clothing retail" required/>
+          </div>
+
+          <div class="field">
+            <label>Which services are you interested in?</label>
+            <div class="service-opts" role="group" aria-label="Service selection">
+              <div class="svc-opt">
+                <input type="checkbox" id="svc-web" name="service_web" value="website"/>
+                <label for="svc-web">
+                  <span class="svc-opt-name">Website Design</span>
+                  <span class="svc-opt-desc">New or redesigned website</span>
+                </label>
+              </div>
+              <div class="svc-opt">
+                <input type="checkbox" id="svc-seo" name="service_seo" value="seo_peo"/>
+                <label for="svc-seo">
+                  <span class="svc-opt-name">SEO &amp; PEO</span>
+                  <span class="svc-opt-desc">Google and AI visibility</span>
+                </label>
+              </div>
+              <div class="svc-opt">
+                <input type="checkbox" id="svc-auto" name="service_auto" value="automation"/>
+                <label for="svc-auto">
+                  <span class="svc-opt-name">Automation</span>
+                  <span class="svc-opt-desc">Workflows and AI tools</span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <div class="field">
+            <label>What is your biggest digital challenge right now?</label>
+            <select name="challenge" aria-label="Biggest digital challenge">
+              <option value="" disabled selected>Choose the one that fits most</option>
+              <option value="no_website">We don't have a website or ours is outdated</option>
+              <option value="not_found">Customers can't find us on Google</option>
+              <option value="no_leads">Our website gets traffic but generates no leads</option>
+              <option value="manual_tasks">We spend too much time on tasks that should be automatic</option>
+              <option value="whatsapp_chaos">We're losing orders and leads through WhatsApp</option>
+              <option value="ai_invisible">We want to be recommended by AI tools like ChatGPT</option>
+              <option value="all_three">All of the above. We need to start somewhere.</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label>Investment range you are considering</label>
+            <div class="budget-opts" role="group" aria-label="Budget range">
+              <div class="budget-opt">
+                <input type="radio" id="b1" name="budget" value="under_5k"/>
+                <label for="b1">Under GHS 5,000</label>
+              </div>
+              <div class="budget-opt">
+                <input type="radio" id="b2" name="budget" value="5k_15k"/>
+                <label for="b2">GHS 5,000 – 15,000</label>
+              </div>
+              <div class="budget-opt">
+                <input type="radio" id="b3" name="budget" value="15k_35k"/>
+                <label for="b3">GHS 15,000 – 35,000</label>
+              </div>
+              <div class="budget-opt">
+                <input type="radio" id="b4" name="budget" value="35k_plus"/>
+                <label for="b4">GHS 35,000+</label>
+              </div>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="message">Anything else we should know?</label>
+            <textarea id="message" name="message" placeholder="Your timeline, goals, questions you already have. Anything that helps us understand your situation."></textarea>
+          </div>
+
+          <div class="form-submit">
+            <button type="submit" class="btn-submit" id="submitBtn">
+              Send my enquiry →
+            </button>
+            <p class="form-note">We respond within 1 business day via WhatsApp. Your information is never shared with third parties.</p>
+          </div>
+        </form>
+
+        <!-- SUCCESS -->
+        <div class="success-msg" id="successMsg" role="status" aria-live="polite">
+          <div class="success-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+          </div>
+          <h2>Your enquiry is in.</h2>
+          <p>We will reach out on WhatsApp within 1 business day to set up a conversation. In the meantime, you can run your free digital audit at score.b-vm.com.</p>
+        </div>
+      </div>
+
+      <!-- SIDEBAR -->
+      <aside class="contact-sidebar" aria-label="Alternative contact options">
+        <div class="sidebar-card wa-card">
+          <h3>Prefer to message directly?</h3>
+          <p>Send us a WhatsApp message with your business name and what you are looking to build. We will respond the same day.</p>
+          <a class="btn-wa" href="https://wa.me/233XXXXXXXXX?text=Hi%2C%20I%20found%20BVM%20Digital%20and%20would%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener noreferrer">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Message on WhatsApp
+          </a>
+        </div>
+
+        <div class="sidebar-card audit-card">
+          <div class="audit-label">Free</div>
+          <h3>Not sure where to start?</h3>
+          <p>Run the Ghana Business Score: an 8-question digital health audit that scores your business out of 100 and shows you exactly what to fix first.</p>
+          <a class="btn-audit" href="https://score.b-vm.com" target="_blank" rel="noopener noreferrer">
+            Check my digital score →
+          </a>
+        </div>
+
+        <div class="sidebar-card info-card">
+          <h3>What happens next</h3>
+          <ul>
+            <li>We review your enquiry and reach out on WhatsApp within 1 business day</li>
+            <li>We schedule a 30 to 45 minute discovery call. No pitch, just questions about your business.</li>
+            <li>We run a digital gap analysis and identify your highest-impact first move</li>
+            <li>We send a specific proposal with clear pricing and expected outcomes</li>
+            <li>You decide. No pressure. No automatic follow-ups if you say no.</li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </div>
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-wrap">
+    <div class="footer-top">
+      <div>
+        <a class="brand" href="index.html" aria-label="BVM Digital home">
+          <svg width="32" height="40" viewBox="0 0 88 108" fill="none" aria-hidden="true">
+            <defs><linearGradient id="lg2" x1="0" y1="0" x2="0" y2="108" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#ffd21c"/><stop offset="48%" stop-color="#ff7b1a"/><stop offset="100%" stop-color="#ff2635"/></linearGradient></defs>
+            <rect x="0" y="4" width="12" height="100" rx="1.5" fill="#ff2635"/>
+            <polyline points="20,8 74,36 20,58 68,82 20,104" stroke="url(#lg2)" stroke-width="11" stroke-linecap="square" stroke-linejoin="miter" fill="none"/>
+          </svg>
+          <span class="brand-text"><strong>BVM</strong><span>Digital</span></span>
+        </a>
+        <p class="footer-brand-copy">The digital execution arm of Bold Vision MultiTech. Building presence, visibility, and automation infrastructure for serious African businesses since 2016.</p>
+      </div>
+      <nav class="footer-col"><h4>Services</h4><ul><li><a href="services-website-design.html">Website Design &amp; Development</a></li><li><a href="services-seo-peo.html">SEO &amp; PEO Visibility</a></li><li><a href="services-automation.html">AI Automation Consulting</a></li></ul></nav>
+      <nav class="footer-col"><h4>Company</h4><ul><li><a href="about.html">About BVM Digital</a></li><li><a href="contact.html">Start a Project</a></li><li><a href="https://b-vm.com" target="_blank" rel="noopener">Bold Vision MultiTech</a></li><li><a href="https://score.b-vm.com" target="_blank" rel="noopener">Free Digital Audit</a></li></ul></nav>
+      <nav class="footer-col"><h4>BVM Ecosystem</h4><ul><li><a href="https://ascendsme.africa" target="_blank" rel="noopener">AscendSME</a></li><li><a href="https://b-vm.com" target="_blank" rel="noopener">CSBot</a></li><li><a href="https://b-vm.com" target="_blank" rel="noopener">Business Brain</a></li><li><a href="https://b-vm.com" target="_blank" rel="noopener">BVM Academy</a></li></ul></nav>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Bold Vision MultiTech · BVM Digital · Accra, Ghana</p>
+      <div class="footer-legal"><a href="#">Privacy</a><a href="#">Terms</a></div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('mainNav');
+  window.addEventListener('scroll', () => { nav.classList.toggle('scrolled', window.scrollY > 48); }, { passive: true });
+  function openMobileNav() { document.getElementById('mobileNav').classList.add('open'); document.body.style.overflow = 'hidden'; }
+  function closeMobileNav() { document.getElementById('mobileNav').classList.remove('open'); document.body.style.overflow = ''; }
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMobileNav(); });
+
+  // Form submission
+  document.getElementById('contactForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    const btn = document.getElementById('submitBtn');
+    btn.textContent = 'Sending...';
+    btn.disabled = true;
+
+    // Simulate submission — replace with real form endpoint (Formspree, Netlify Forms, etc.)
+    setTimeout(() => {
+      document.getElementById('contactForm').style.display = 'none';
+      document.getElementById('successMsg').classList.add('show');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }, 1200);
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Web Design, SEO &amp; AI Consulting for Ghanaian Businesses | BVM Digital</title>
+  <meta name="description" content="BVM Digital helps Ghanaian businesses get found on Google, recommended by AI, and run on systems that free up the founder's time. Website design, SEO, PEO, and AI automation consulting for SMEs across Ghana and Africa."/>
+  <meta property="og:title" content="Web Design, SEO &amp; AI Consulting for Ghanaian Businesses | BVM Digital"/>
+  <meta property="og:description" content="Not a web agency. The digital execution arm of Bold Vision MultiTech. We build presence, visibility, and automation for serious African businesses."/>
+  <meta property="og:type" content="website"/>
+  <meta name="robots" content="index, follow"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "BVM Digital",
+    "description": "Digital services for African businesses: website design, SEO, PEO (Prompt Engine Optimisation), and AI automation consulting for SMEs across Ghana and Africa.",
+    "url": "https://bvmdigital.b-vm.com",
+    "parentOrganization": {
+      "@type": "Organization",
+      "name": "Bold Vision MultiTech",
+      "url": "https://b-vm.com",
+      "foundingDate": "2016"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Accra",
+      "addressCountry": "GH"
+    },
+    "areaServed": ["Ghana", "Africa"],
+    "serviceType": ["Website Design", "SEO", "Prompt Engine Optimisation", "AI Automation Consulting"],
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "BVM Digital Services",
+      "itemListElement": [
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Website Design and Development", "description": "Conversion-first, mobile-first websites for African businesses"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "SEO and PEO Visibility", "description": "Google search ranking and AI recommendation optimisation for Ghanaian SMEs"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "AI Automation Consulting", "description": "Workflow automation using Make.com and n8n for African small businesses"}}
+      ]
+    },
+    "knowsAbout": ["Prompt Engine Optimisation", "PEO", "SEO Ghana", "AI automation for SMEs", "digital infrastructure Africa"]
+  }
+  </script>
+  <style>
+    :root {
+      --black:#06070a; --ink:#0f1015; --paper:#f8f6ef; --paper2:#fffdf8;
+      --muted:#6b7078; --line:#e7e4dd;
+      --red:#ff2635; --orange:#ff7b1a; --yellow:#ffd21c;
+      --grad:linear-gradient(100deg,#ffd21c,#ff7b1a,#ff2635);
+    }
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{background:var(--paper2);color:var(--ink);font-family:"Instrument Sans",system-ui,-apple-system,sans-serif;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+    a{text-decoration:none;color:inherit}
+
+    /* NAV */
+    .nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:20px 0;transition:background .3s,border-color .3s}
+    .nav.scrolled{background:rgba(6,7,10,.9);backdrop-filter:blur(20px);border-bottom:1px solid rgba(255,255,255,.07)}
+    .nav-inner{max-width:1280px;margin:0 auto;padding:0 32px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:12px;flex-shrink:0}
+    .brand-text strong{display:block;font:700 24px/1 "Space Grotesk",sans-serif;letter-spacing:.06em;color:#fff}
+    .brand-text span{display:block;font-size:9.5px;font-weight:700;letter-spacing:.46em;color:rgba(255,255,255,.45);text-transform:uppercase;margin-top:2px}
+    .nav-links{display:flex;align-items:center;gap:30px}
+    .nav-links a{font-size:13.5px;font-weight:600;color:rgba(255,255,255,.65);transition:color .2s}
+    .nav-links a:hover{color:#fff}
+    .nav-cta{background:var(--grad);color:var(--black) !important;padding:10px 18px;border-radius:6px;font-weight:800 !important;font-size:13px !important;transition:opacity .2s,transform .2s !important}
+    .nav-cta:hover{opacity:.9;transform:translateY(-1px)}
+    .nav-toggle{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px;background:none;border:none}
+    .nav-toggle span{display:block;width:22px;height:2px;background:#fff;border-radius:2px}
+    .mobile-nav{display:none;position:fixed;inset:0;background:rgba(6,7,10,.97);backdrop-filter:blur(20px);z-index:99;flex-direction:column;align-items:center;justify-content:center;gap:28px}
+    .mobile-nav.open{display:flex}
+    .mobile-nav a{font:700 26px/1 "Space Grotesk",sans-serif;color:rgba(255,255,255,.7);letter-spacing:-.04em;transition:color .2s}
+    .mobile-nav a:hover{color:#fff}
+    .mobile-close{position:absolute;top:22px;right:26px;background:none;border:none;color:rgba(255,255,255,.5);font-size:26px;cursor:pointer;line-height:1}
+
+    /* HERO */
+    .hero{background:var(--black);min-height:100vh;display:flex;flex-direction:column;position:relative;overflow:hidden}
+    .hero-glow{position:absolute;border-radius:50%;filter:blur(120px);pointer-events:none}
+    .hero-glow-a{width:700px;height:700px;background:var(--yellow);opacity:.14;top:-200px;right:-120px}
+    .hero-glow-b{width:500px;height:500px;background:var(--red);opacity:.08;bottom:60px;left:-160px}
+    .hero-body{flex:1;max-width:1280px;margin:0 auto;padding:160px 32px 56px;width:100%;display:grid;grid-template-columns:1fr 360px;gap:56px;align-items:center}
+    .hero-eyebrow{display:inline-flex;align-items:center;gap:10px;margin-bottom:22px;color:rgba(255,255,255,.45);font-size:11.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase}
+    .hero-eyebrow::before{content:'';display:block;width:30px;height:1px;background:var(--grad)}
+    h1{font:700 clamp(50px,7.5vw,108px)/.88 "Space Grotesk",sans-serif;letter-spacing:-.07em;color:#fff;max-width:760px}
+    h1 em{font-style:normal;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .hero-sub{margin-top:26px;max-width:520px;color:rgba(255,255,255,.52);font-size:17.5px;line-height:1.68}
+    .hero-actions{display:flex;align-items:center;gap:16px;margin-top:34px;flex-wrap:wrap}
+    .btn-primary{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;background:var(--grad);color:var(--black);font-weight:800;font-size:14.5px;border-radius:6px;letter-spacing:-.01em;transition:transform .2s,box-shadow .2s;box-shadow:0 10px 32px rgba(255,93,32,.26)}
+    .btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 44px rgba(255,93,32,.34)}
+    .btn-outline{display:inline-flex;align-items:center;gap:8px;padding:14px 24px;border:1px solid rgba(255,255,255,.16);color:rgba(255,255,255,.8);font-weight:700;font-size:14.5px;border-radius:6px;transition:border-color .2s,color .2s}
+    .btn-outline:hover{border-color:rgba(255,255,255,.4);color:#fff}
+
+    /* Hero side panel */
+    .hero-panel{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:26px;overflow:hidden}
+    .hero-panel-label{font-size:10px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--yellow);margin-bottom:18px}
+    .hero-stat{border-top:1px solid rgba(255,255,255,.07);padding:15px 0;display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+    .hero-stat:first-of-type{border-top:none;padding-top:0}
+    .hero-stat-val{font:700 34px/1 "Space Grotesk",sans-serif;letter-spacing:-.07em;color:#fff;white-space:nowrap}
+    .hero-stat-val small{font-size:15px;color:rgba(255,255,255,.35);letter-spacing:0}
+    .hero-stat-desc{color:rgba(255,255,255,.4);font-size:13px;line-height:1.45;font-weight:500;text-align:right;max-width:156px}
+
+    /* Pillars strip */
+    .pillars{border-top:1px solid rgba(255,255,255,.07);display:grid;grid-template-columns:repeat(3,1fr)}
+    .pillar{padding:26px 30px;border-right:1px solid rgba(255,255,255,.07);position:relative}
+    .pillar:last-child{border-right:none}
+    .pillar-num{font-size:10.5px;font-weight:800;letter-spacing:.22em;color:rgba(255,255,255,.22);margin-bottom:9px}
+    .pillar-name{font:600 17px/1 "Space Grotesk",sans-serif;color:#fff;margin-bottom:7px}
+    .pillar-desc{font-size:13px;color:rgba(255,255,255,.38);line-height:1.5;max-width:280px}
+    .pillar-dot{position:absolute;top:26px;right:28px;width:7px;height:7px;border-radius:50%}
+    .p1 .pillar-dot{background:var(--red)}
+    .p2 .pillar-dot{background:var(--orange)}
+    .p3 .pillar-dot{background:var(--yellow)}
+
+    /* SHARED SECTION STYLES */
+    .section-label{display:inline-flex;align-items:center;gap:9px;font-size:11px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--red);margin-bottom:18px}
+    .section-label::before{content:'';width:26px;height:1.5px;background:var(--grad);display:block;flex-shrink:0}
+
+    /* SERVICES */
+    .services-sec{background:var(--paper2);padding:96px 0}
+    .services-wrap{max-width:1280px;margin:0 auto;padding:0 32px}
+    .services-head{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:60px}
+    .services-head h2{font:700 clamp(34px,4.4vw,58px)/.95 "Space Grotesk",sans-serif;letter-spacing:-.065em}
+    .services-head p{color:var(--muted);font-size:16.5px;line-height:1.65;max-width:420px}
+    .svc-row{border-top:1px solid var(--line);display:grid;grid-template-columns:72px 1fr 200px;gap:28px;padding:38px 0;align-items:start}
+    .svc-row:last-child{border-bottom:1px solid var(--line)}
+    .svc-num{font:800 12px/1 "Instrument Sans",sans-serif;letter-spacing:.14em;color:#bbb;padding-top:5px}
+    .svc-icon{width:44px;height:44px;border-radius:10px;background:var(--paper);border:1px solid var(--line);display:grid;place-items:center;margin-bottom:16px}
+    .svc-icon svg{width:20px;height:20px;stroke:var(--red);stroke-width:1.8;fill:none}
+    .svc-title{font:700 26px/1.05 "Space Grotesk",sans-serif;letter-spacing:-.055em;margin-bottom:10px}
+    .svc-desc{color:#505762;font-size:14.5px;line-height:1.6;max-width:460px;margin-bottom:18px}
+    .tags{display:flex;gap:7px;flex-wrap:wrap}
+    .tag{padding:4px 11px;background:var(--paper);border:1px solid var(--line);border-radius:4px;font-size:11.5px;font-weight:700;color:#5a6170;letter-spacing:.02em}
+    .tag.hi{background:rgba(255,38,53,.05);border-color:rgba(255,38,53,.2);color:var(--red)}
+    .svc-aside{display:flex;flex-direction:column;align-items:flex-end;gap:14px;padding-top:4px}
+    .svc-price-from{font-size:10px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:3px}
+    .svc-price-val{font:700 18px/1 "Space Grotesk",sans-serif;letter-spacing:-.04em;text-align:right}
+    .svc-link{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;font-weight:800;color:var(--ink);border-bottom:1.5px solid var(--ink);padding-bottom:2px;transition:color .2s,border-color .2s}
+    .svc-link:hover{color:var(--red);border-color:var(--red)}
+
+    /* MANIFESTO */
+    .manifesto{background:var(--black);padding:96px 0}
+    .manifesto-wrap{max-width:1280px;margin:0 auto;padding:0 32px;display:grid;grid-template-columns:1.05fr .95fr;gap:72px;align-items:center}
+    .manifesto h2{font:700 clamp(36px,4.8vw,66px)/.91 "Space Grotesk",sans-serif;letter-spacing:-.07em;color:#fff;padding-left:26px;position:relative;max-width:560px}
+    .manifesto h2::before{content:'';position:absolute;left:0;top:5px;width:4px;height:86%;background:var(--grad);border-radius:999px}
+    .manifesto h2 span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .manifesto-body{color:rgba(255,255,255,.5);font-size:17px;line-height:1.72;margin-bottom:28px}
+    .manifesto-body strong{color:rgba(255,255,255,.88);font-weight:600}
+    .manifesto-pts{list-style:none;display:flex;flex-direction:column;gap:13px}
+    .manifesto-pts li{display:flex;gap:11px;align-items:flex-start;color:rgba(255,255,255,.58);font-size:14.5px;line-height:1.55}
+    .manifesto-pts li::before{content:'';display:block;width:16px;height:16px;border-radius:50%;background:var(--grad);flex-shrink:0;margin-top:3px;opacity:.65}
+
+    /* PROOF */
+    .proof-sec{background:var(--paper);padding:96px 0}
+    .proof-wrap{max-width:1280px;margin:0 auto;padding:0 32px}
+    .proof-head{margin-bottom:56px}
+    .proof-head h2{font:700 clamp(32px,3.8vw,54px)/.95 "Space Grotesk",sans-serif;letter-spacing:-.065em;max-width:580px}
+    .proof-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:0}
+    .proof-item{padding:38px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:44px 1fr;gap:22px;align-items:start}
+    .proof-item:nth-child(odd){padding-right:44px}
+    .proof-item:nth-child(even){padding-left:44px;border-left:1px solid var(--line)}
+    .proof-n{font:800 38px/1 "Space Grotesk",sans-serif;letter-spacing:-.07em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;padding-top:3px}
+    .proof-item h3{font:700 18px/1.12 "Space Grotesk",sans-serif;letter-spacing:-.04em;margin-bottom:9px}
+    .proof-item p{color:var(--muted);font-size:14.5px;line-height:1.62;max-width:400px}
+
+    /* ECOSYSTEM */
+    .eco-sec{background:var(--black);padding:96px 0}
+    .eco-wrap{max-width:1280px;margin:0 auto;padding:0 32px}
+    .eco-head{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-bottom:56px;align-items:end}
+    .eco-head h2{font:700 clamp(36px,4.6vw,62px)/.91 "Space Grotesk",sans-serif;letter-spacing:-.07em;color:#fff}
+    .eco-head h2 span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .eco-head p{color:rgba(255,255,255,.46);font-size:16px;line-height:1.68}
+    .eco-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.07);border-radius:16px;overflow:hidden}
+    .eco-card{background:#0b0c11;padding:26px}
+    .eco-badge{display:inline-block;padding:3px 9px;border:1px solid rgba(255,255,255,.1);border-radius:4px;font-size:10.5px;font-weight:700;letter-spacing:.05em;color:rgba(255,255,255,.4);margin-bottom:14px}
+    .eco-card h3{font:700 17px/1.1 "Space Grotesk",sans-serif;color:#fff;margin-bottom:8px;letter-spacing:-.02em}
+    .eco-card p{color:rgba(255,255,255,.34);font-size:13px;line-height:1.52}
+    .eco-door{grid-column:1/-1;background:rgba(255,210,28,.05);border-top:1px solid rgba(255,255,255,.07);padding:22px 26px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .eco-door p{color:rgba(255,255,255,.5);font-size:14.5px;line-height:1.55;max-width:640px}
+    .eco-door p strong{color:rgba(255,255,255,.88)}
+
+    /* CTA */
+    .cta-sec{background:var(--paper2);padding:96px 0}
+    .cta-wrap{max-width:1280px;margin:0 auto;padding:0 32px}
+    .cta-box{background:var(--black);border-radius:18px;padding:60px;display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center;position:relative;overflow:hidden}
+    .cta-box::before{content:'';position:absolute;width:500px;height:500px;border-radius:50%;background:var(--yellow);filter:blur(120px);opacity:.07;top:-200px;right:-80px;pointer-events:none}
+    .cta-label{font-size:10.5px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--yellow);margin-bottom:14px}
+    .cta-box h2{font:700 clamp(30px,3.8vw,50px)/.94 "Space Grotesk",sans-serif;letter-spacing:-.065em;color:#fff;margin-bottom:12px;max-width:540px}
+    .cta-box p{color:rgba(255,255,255,.46);font-size:15.5px;line-height:1.62;max-width:500px}
+    .cta-btns{display:flex;flex-direction:column;gap:10px;align-items:flex-end;flex-shrink:0}
+    .btn-wa{display:inline-flex;align-items:center;gap:9px;padding:11px 18px;border:1px solid rgba(255,255,255,.1);color:rgba(255,255,255,.55);font-size:13px;font-weight:700;border-radius:6px;transition:border-color .2s,color .2s;white-space:nowrap}
+    .btn-wa:hover{border-color:rgba(255,255,255,.28);color:#fff}
+
+    /* FOOTER */
+    .footer{background:var(--black);border-top:1px solid rgba(255,255,255,.06);padding:60px 0 28px}
+    .footer-wrap{max-width:1280px;margin:0 auto;padding:0 32px}
+    .footer-top{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:44px;margin-bottom:52px}
+    .footer-brand-copy{color:rgba(255,255,255,.34);font-size:13.5px;line-height:1.65;max-width:260px;margin-top:14px}
+    .footer-col h4{font-size:10.5px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.28);margin-bottom:16px}
+    .footer-col ul{list-style:none;display:flex;flex-direction:column;gap:11px}
+    .footer-col ul a{color:rgba(255,255,255,.5);font-size:13.5px;transition:color .2s}
+    .footer-col ul a:hover{color:#fff}
+    .footer-bottom{border-top:1px solid rgba(255,255,255,.06);padding-top:24px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+    .footer-bottom p,.footer-legal a{color:rgba(255,255,255,.22);font-size:12.5px}
+    .footer-legal{display:flex;gap:20px}
+    .footer-legal a{transition:color .2s}
+    .footer-legal a:hover{color:rgba(255,255,255,.6)}
+
+    /* RESPONSIVE */
+    @media(max-width:1024px){
+      .hero-body{grid-template-columns:1fr}
+      .hero-panel{display:none}
+      .services-head{grid-template-columns:1fr}
+      .manifesto-wrap{grid-template-columns:1fr;gap:40px}
+      .eco-head{grid-template-columns:1fr}
+      .eco-grid{grid-template-columns:repeat(2,1fr)}
+      .footer-top{grid-template-columns:1fr 1fr}
+    }
+    @media(max-width:768px){
+      .nav-links{display:none}
+      .nav-toggle{display:flex}
+      .pillars{grid-template-columns:1fr}
+      .pillar{border-right:none;border-top:1px solid rgba(255,255,255,.07)}
+      .pillar:first-child{border-top:none}
+      .svc-row{grid-template-columns:44px 1fr}
+      .svc-aside{display:none}
+      .proof-grid{grid-template-columns:1fr}
+      .proof-item:nth-child(even){padding-left:0;border-left:none}
+      .proof-item:nth-child(odd){padding-right:0}
+      .cta-box{grid-template-columns:1fr;padding:32px 22px}
+      .cta-btns{align-items:flex-start}
+      .eco-grid{grid-template-columns:1fr}
+      .footer-top{grid-template-columns:1fr;gap:32px}
+      .eco-door{flex-direction:column;align-items:flex-start}
+    }
+    @media(max-width:480px){
+      .hero-body,.services-wrap,.manifesto-wrap,.proof-wrap,.eco-wrap,.cta-wrap,.footer-wrap{padding-left:20px;padding-right:20px}
+      h1{font-size:44px}
+      .nav-inner{padding:0 20px}
+      .cta-box{padding:28px 20px}
+    }
+  </style>
+</head>
+<body>
+
+<div class="mobile-nav" id="mobileNav" role="dialog" aria-modal="true" aria-label="Navigation menu">
+  <button class="mobile-close" onclick="closeMobileNav()" aria-label="Close menu">✕</button>
+  <a href="index.html" onclick="closeMobileNav()">Home</a>
+  <a href="services-website-design.html" onclick="closeMobileNav()">Website Design</a>
+  <a href="services-seo-peo.html" onclick="closeMobileNav()">SEO &amp; PEO</a>
+  <a href="services-automation.html" onclick="closeMobileNav()">Automation</a>
+  <a href="pricing.html" onclick="closeMobileNav()">Pricing</a>
+  <a href="blog/index.html" onclick="closeMobileNav()">Blog</a>
+  <a href="about.html" onclick="closeMobileNav()">About</a>
+  <a href="contact.html" class="btn-primary" style="font-size:16px;border-radius:8px" onclick="closeMobileNav()">Start a Project →</a>
+</div>
+
+<nav class="nav" id="mainNav" role="navigation" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a class="brand" href="index.html" aria-label="BVM Digital home">
+      <svg width="40" height="50" viewBox="0 0 88 108" fill="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="lg1" x1="0" y1="0" x2="0" y2="108" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#ffd21c"/>
+            <stop offset="48%" stop-color="#ff7b1a"/>
+            <stop offset="100%" stop-color="#ff2635"/>
+          </linearGradient>
+        </defs>
+        <rect x="0" y="4" width="12" height="100" rx="1.5" fill="#ff2635"/>
+        <polyline points="20,8 74,36 20,58 68,82 20,104" stroke="url(#lg1)" stroke-width="11" stroke-linecap="square" stroke-linejoin="miter" fill="none"/>
+      </svg>
+      <span class="brand-text"><strong>BVM</strong><span>Digital</span></span>
+    </a>
+    <div class="nav-links" role="list">
+      <a href="index.html" role="listitem">Home</a>
+      <a href="services-website-design.html" role="listitem">Website Design</a>
+      <a href="services-seo-peo.html" role="listitem">SEO &amp; PEO</a>
+      <a href="services-automation.html" role="listitem">Automation</a>
+      <a href="pricing.html" role="listitem">Pricing</a>
+      <a href="blog/index.html" role="listitem">Blog</a>
+      <a href="about.html" role="listitem">About</a>
+      <a href="contact.html" class="nav-cta" role="listitem">Start a Project</a>
+    </div>
+    <button class="nav-toggle" onclick="openMobileNav()" aria-label="Open navigation menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="top" aria-labelledby="hero-heading">
+  <div class="hero-glow hero-glow-a" aria-hidden="true"></div>
+  <div class="hero-glow hero-glow-b" aria-hidden="true"></div>
+
+  <div class="hero-body">
+    <div>
+      <div class="hero-eyebrow">Accra, Ghana &nbsp;·&nbsp; Est. 2016 &nbsp;·&nbsp; Bold Vision MultiTech</div>
+      <h1 id="hero-heading">
+        Be found.<br>Be known.<br>Be <em>chosen.</em>
+      </h1>
+      <p class="hero-sub">
+        BVM Digital builds the digital presence and visibility that put Ghanaian businesses in front of the right buyers — on Google, on AI tools, and on every screen that matters.
+      </p>
+      <div class="hero-actions">
+        <a class="btn-primary" href="contact.html">Start a project →</a>
+        <a class="btn-outline" href="#services">See how it works</a>
+      </div>
+    </div>
+
+    <aside class="hero-panel" aria-label="The visibility gap in Ghana">
+      <div class="hero-panel-label">The visibility gap, Ghana 2026</div>
+      <div class="hero-stat">
+        <div class="hero-stat-val">92<small>%</small></div>
+        <div class="hero-stat-desc">of Ghanaian businesses have no formal digital presence — invisible to the buyers searching right now</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-val">60<small>%+</small></div>
+        <div class="hero-stat-desc">of searches end without a click — AI tools now answer the question before anyone visits a website</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-val">77<small>%</small></div>
+        <div class="hero-stat-desc">of Ghanaian web traffic is mobile — presence that does not work on a phone does not work at all</div>
+      </div>
+    </aside>
+  </div>
+
+  <div class="pillars" role="list" aria-label="Three pillars of BVM Digital">
+    <div class="pillar p1" role="listitem">
+      <div class="pillar-dot" aria-hidden="true"></div>
+      <div class="pillar-num">01</div>
+      <div class="pillar-name">A presence worth finding</div>
+      <p class="pillar-desc">A professional website that loads fast on every Ghanaian network, looks right on every phone, and earns trust within seconds of arriving.</p>
+    </div>
+    <div class="pillar p2" role="listitem">
+      <div class="pillar-dot" aria-hidden="true"></div>
+      <div class="pillar-num">02</div>
+      <div class="pillar-name">Visibility where buyers look</div>
+      <p class="pillar-desc">Google puts you in front of active searches. PEO puts you in the AI answer. Both channels working together is the strongest visibility position a Ghanaian business can hold.</p>
+    </div>
+    <div class="pillar p3" role="listitem">
+      <div class="pillar-dot" aria-hidden="true"></div>
+      <div class="pillar-num">03</div>
+      <div class="pillar-name">Systems that keep it running</div>
+      <p class="pillar-desc">Automated follow-up, WhatsApp responses, appointment reminders. The infrastructure that keeps your business visible and responsive without depending on you being available every hour.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services-sec" id="services" aria-labelledby="services-heading">
+  <div class="services-wrap">
+    <div class="services-head">
+      <div>
+        <div class="section-label" aria-hidden="true">What we build</div>
+        <h2 id="services-heading">Three services.<br>One clear goal:<br><em>be impossible to miss.</em></h2>
+      </div>
+      <p>Each service builds a different layer of visibility. Together they make your business the obvious choice when the right buyer is looking.</p>
+    </div>
+
+    <div role="list" aria-label="BVM Digital services">
+      <article class="svc-row" role="listitem">
+        <div class="svc-num" aria-hidden="true">01</div>
+        <div>
+          <div class="svc-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 18v2M16 18v2M5 21h14"/></svg>
+          </div>
+          <h3 class="svc-title">Website Design &amp; Development</h3>
+          <p class="svc-desc">A professional digital presence that loads fast on Ghanaian networks, earns trust within seconds, and represents your business properly on every screen. Mobile-first, SEO-ready from day one.</p>
+          <div class="tags" aria-label="Service features">
+            <span class="tag">Conversion-focused</span>
+            <span class="tag">Mobile-first at 375px</span>
+            <span class="tag">SEO-ready from day one</span>
+            <span class="tag">CMS included</span>
+          </div>
+        </div>
+        <div class="svc-aside">
+          <a class="svc-link" href="services-website-design.html">Full details →</a>
+        </div>
+      </article>
+
+      <article class="svc-row" role="listitem">
+        <div class="svc-num" aria-hidden="true">02</div>
+        <div>
+          <div class="svc-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+          </div>
+          <h3 class="svc-title">SEO &amp; PEO Visibility</h3>
+          <p class="svc-desc">The right buyers find you on Google and get recommended by AI tools before they reach a competitor. SEO brings the searches. PEO — Prompt Engine Optimisation, a term BVM Digital coined — puts your business in the AI answer. Together, they are the strongest visibility advantage available to a Ghanaian business right now.</p>
+          <div class="tags" aria-label="Service features">
+            <span class="tag">Local SEO for Ghana</span>
+            <span class="tag hi">PEO: AI recommendation</span>
+            <span class="tag">Technical SEO</span>
+            <span class="tag">Monthly rank reports</span>
+          </div>
+        </div>
+        <div class="svc-aside">
+          <a class="svc-link" href="services-seo-peo.html">Full details →</a>
+        </div>
+      </article>
+
+      <article class="svc-row" role="listitem">
+        <div class="svc-num" aria-hidden="true">03</div>
+        <div>
+          <div class="svc-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+          </div>
+          <h3 class="svc-title">AI Automation Consulting</h3>
+          <p class="svc-desc">Automated WhatsApp replies, appointment reminders, follow-up sequences, and invoice delivery. The systems that keep your business visible and responsive around the clock, without it depending on whether you are at your phone.</p>
+          <div class="tags" aria-label="Service features">
+            <span class="tag">WhatsApp automation</span>
+            <span class="tag">Invoice workflows</span>
+            <span class="tag">Make.com and n8n</span>
+            <span class="tag">Practical, not theoretical</span>
+          </div>
+        </div>
+        <div class="svc-aside">
+          <a class="svc-link" href="services-automation.html">Full details →</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PROOF -->
+<section class="proof-sec" id="proof" aria-labelledby="proof-heading">
+  <div class="proof-wrap">
+    <div class="proof-head">
+      <div class="section-label" aria-hidden="true">Why BVM Digital</div>
+      <h2 id="proof-heading">Four reasons clients become more visible after working with us.</h2>
+    </div>
+    <div class="proof-grid" role="list">
+      <div class="proof-item" role="listitem">
+        <div class="proof-n" aria-hidden="true">01</div>
+        <div>
+          <h3>PEO expertise. We coined the term.</h3>
+          <p>BVM Digital is one of the only firms in Ghana actively building and measuring Prompt Engine Optimisation (PEO) strategies for SMEs. We track AI model recommendations as a specific, reportable metric alongside traditional rankings. No other agency in Ghana is doing this yet.</p>
+        </div>
+      </div>
+      <div class="proof-item" role="listitem">
+        <div class="proof-n" aria-hidden="true">02</div>
+        <div>
+          <h3>The full BVM product suite behind every project</h3>
+          <p>When you work with BVM Digital, you get access to AscendSME, CSBot, Business Brain, and the AI Social Media Manager. We built these ourselves. No competitor in Ghana has the same toolkit, and building it would take years.</p>
+        </div>
+      </div>
+      <div class="proof-item" role="listitem">
+        <div class="proof-n" aria-hidden="true">03</div>
+        <div>
+          <h3>Every project is scoped around a result, not a deliverable</h3>
+          <p>Leads generated. Visibility gained. Time recovered. Every engagement starts with a defined success metric. Not pages delivered or keywords targeted.</p>
+        </div>
+      </div>
+      <div class="proof-item" role="listitem">
+        <div class="proof-n" aria-hidden="true">04</div>
+        <div>
+          <h3>Built for how Ghanaian customers actually buy</h3>
+          <p>Mobile-first. WhatsApp-native. Local search-ready for Accra, Kumasi, and Takoradi. What converts a customer in Ghana is different from what converts one in London. We know the difference.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ECOSYSTEM -->
+<section class="eco-sec" id="ecosystem" aria-labelledby="eco-heading">
+  <div class="eco-wrap">
+    <div class="eco-head">
+      <div>
+        <div class="section-label" style="color:var(--yellow)" aria-hidden="true">The BVM ecosystem</div>
+        <h2 id="eco-heading">BVM Digital is <span>the door</span> into the full BVM suite.</h2>
+      </div>
+      <p>Most clients start with one service. During that project, we connect them to the tools we have been building since 2016. These are not referrals to other companies. They are products BVM owns, and our clients get access to all of them.</p>
+    </div>
+    <div class="eco-grid" role="list" aria-label="BVM product ecosystem">
+      <div class="eco-card" role="listitem">
+        <div class="eco-badge">Platform</div>
+        <h3>AscendSME</h3>
+        <p>All-in-one business management: invoicing, inventory, CRM, shop, HRM. As you use it, your business builds a Sustainability Score, a verifiable credibility record built from how you actually operate, not what you claim.</p>
+      </div>
+      <div class="eco-card" role="listitem">
+        <div class="eco-badge">AI Product</div>
+        <h3>CSBot</h3>
+        <p>WhatsApp-native customer service and lead qualification bot. Handles standard enquiries, presents products, analyses purchase intent, and passes hot leads to the sales team with a confidence score.</p>
+      </div>
+      <div class="eco-card" role="listitem">
+        <div class="eco-badge">AI Product</div>
+        <h3>Business Brain</h3>
+        <p>Brand-aware knowledge base and FAQ system. Structured content that gives AI tools the signals they need to confidently recommend your business when people search relevant questions online.</p>
+      </div>
+      <div class="eco-card" role="listitem">
+        <div class="eco-badge">AI Product</div>
+        <h3>AI Social Media Manager</h3>
+        <p>Brand-voice content calendar generated and scheduled automatically. 30 days of on-brand social content in one session, designed and ready to publish without needing a dedicated social media person.</p>
+      </div>
+      <div class="eco-door">
+        <p>Most of our clients stay because the tools we connect them to keep working. <strong>The project starts the relationship. The suite keeps it going.</strong></p>
+        <a class="btn-outline" href="about.html" style="flex-shrink:0;white-space:nowrap">How the ecosystem works →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-sec" aria-labelledby="cta-heading">
+  <div class="cta-wrap">
+    <div class="cta-box">
+      <div>
+        <div class="cta-label">Start with a free audit</div>
+        <h2 id="cta-heading">Find out exactly where your business is invisible.</h2>
+        <p>Run the free Ghana Business Score. 8 questions. Score out of 100. It shows you the specific gaps keeping the right buyers from finding you right now.</p>
+      </div>
+      <div class="cta-btns">
+        <a class="btn-primary" href="https://score.b-vm.com" target="_blank" rel="noopener" style="white-space:nowrap">Get my free score →</a>
+        <a class="btn-wa" href="https://wa.me/233XXXXXXXXX" target="_blank" rel="noopener noreferrer">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Message us on WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer" role="contentinfo">
+  <div class="footer-wrap">
+    <div class="footer-top">
+      <div>
+        <a class="brand" href="index.html" aria-label="BVM Digital home">
+          <svg width="32" height="40" viewBox="0 0 88 108" fill="none" aria-hidden="true">
+            <defs><linearGradient id="lg2" x1="0" y1="0" x2="0" y2="108" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#ffd21c"/><stop offset="48%" stop-color="#ff7b1a"/><stop offset="100%" stop-color="#ff2635"/></linearGradient></defs>
+            <rect x="0" y="4" width="12" height="100" rx="1.5" fill="#ff2635"/>
+            <polyline points="20,8 74,36 20,58 68,82 20,104" stroke="url(#lg2)" stroke-width="11" stroke-linecap="square" stroke-linejoin="miter" fill="none"/>
+          </svg>
+          <span class="brand-text"><strong>BVM</strong><span>Digital</span></span>
+        </a>
+        <p class="footer-brand-copy">The digital execution arm of Bold Vision MultiTech. Building presence, visibility, and automation for serious African businesses since 2016.</p>
+      </div>
+      <nav class="footer-col" aria-label="Services navigation">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services-website-design.html">Website Design &amp; Development</a></li>
+          <li><a href="services-seo-peo.html">SEO &amp; PEO Visibility</a></li>
+          <li><a href="services-automation.html">AI Automation Consulting</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-label="Company navigation">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About BVM Digital</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="blog/index.html">Blog</a></li>
+          <li><a href="contact.html">Start a Project</a></li>
+          <li><a href="https://b-vm.com" target="_blank" rel="noopener">Bold Vision MultiTech</a></li>
+          <li><a href="https://score.b-vm.com" target="_blank" rel="noopener">Free Digital Audit</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-label="BVM ecosystem navigation">
+        <h4>BVM Ecosystem</h4>
+        <ul>
+          <li><a href="https://ascendsme.africa" target="_blank" rel="noopener">AscendSME</a></li>
+          <li><a href="https://b-vm.com" target="_blank" rel="noopener">CSBot</a></li>
+          <li><a href="https://b-vm.com" target="_blank" rel="noopener">Business Brain</a></li>
+          <li><a href="https://b-vm.com" target="_blank" rel="noopener">BVM Academy</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Bold Vision MultiTech · BVM Digital · Accra, Ghana</p>
+      <div class="footer-legal">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('mainNav');
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('scrolled', window.scrollY > 48);
+  }, { passive: true });
+
+  function openMobileNav() {
+    document.getElementById('mobileNav').classList.add('open');
+    document.body.style.overflow = 'hidden';
+    document.querySelector('.nav-toggle').setAttribute('aria-expanded', 'true');
+  }
+  function closeMobileNav() {
+    document.getElementById('mobileNav').classList.remove('open');
+    document.body.style.overflow = '';
+    document.querySelector('.nav-toggle').setAttribute('aria-expanded', 'false');
+  }
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMobileNav(); });
+</script>
+</body>
+</html>

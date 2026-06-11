@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About BVM Digital | Digital Infrastructure for African Businesses</title>
+  <meta name="description" content="BVM Digital is the digital services subsidiary of Bold Vision MultiTech, founded in Accra, Ghana in 2016. Learn about our positioning, our product suite, and how we build real systems for African businesses."/>
+  <meta property="og:title" content="About BVM Digital | The Execution Arm of Bold Vision MultiTech"/>
+  <meta property="og:description" content="African businesses don't have a potential problem. They have an infrastructure problem. BVM Digital is the execution partner that fixes it."/>
+  <meta name="robots" content="index, follow"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    "mainEntity": {
+      "@type": "ProfessionalService",
+      "name": "BVM Digital",
+      "description": "BVM Digital is the digital services subsidiary of Bold Vision MultiTech. Not a web agency. The execution partner that builds website, SEO, PEO, and automation infrastructure for serious African businesses.",
+      "foundingDate": "2016",
+      "founder": {"@type": "Person", "name": "Collins Lartey", "jobTitle": "Founder and Visionary, Bold Vision MultiTech"},
+      "address": {"@type": "PostalAddress", "addressLocality": "Accra", "addressCountry": "GH"},
+      "parentOrganization": {"@type": "Organization", "name": "Bold Vision MultiTech", "url": "https://b-vm.com"}
+    }
+  }
+  </script>
+  <style>
+    :root {
+      --black:#06070a; --ink:#0f1015; --paper:#f8f6ef; --paper2:#fffdf8;
+      --muted:#6b7078; --line:#e7e4dd;
+      --red:#ff2635; --orange:#ff7b1a; --yellow:#ffd21c;
+      --grad:linear-gradient(100deg,#ffd21c,#ff7b1a,#ff2635);
+    }
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{background:var(--paper2);color:var(--ink);font-family:"Instrument Sans",system-ui,-apple-system,sans-serif;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+    a{text-decoration:none;color:inherit}
+
+    /* NAV */
+    .nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:20px 0;transition:background .3s,border-color .3s}
+    .nav.scrolled{background:rgba(6,7,10,.9);backdrop-filter:blur(20px);border-bottom:1px solid rgba(255,255,255,.07)}
+    .nav-inner{max-width:1280px;margin:0 auto;padding:0 32px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:12px;flex-shrink:0}
+    .brand-text strong{display:block;font:700 24px/1 "Space Grotesk",sans-serif;letter-spacing:.06em;color:#fff}
+    .brand-text span{display:block;font-size:9.5px;font-weight:700;letter-spacing:.46em;color:rgba(255,255,255,.45);text-transform:uppercase;margin-top:2px}
+    .nav-links{display:flex;align-items:center;gap:30px}
+    .nav-links a{font-size:13.5px;font-weight:600;color:rgba(255,255,255,.65);transition:color .2s}
+    .nav-links a:hover,.nav-links a.active{color:#fff}
+    .nav-cta{background:var(--grad);color:var(--black) !important;padding:10px 18px;border-radius:6px;font-weight:800 !important;font-size:13px !important;transition:opacity .2s,transform .2s !important}
+    .nav-cta:hover{opacity:.9;transform:translateY(-1px)}
+    .nav-toggle{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px;background:none;border:none}
+    .nav-toggle span{display:block;width:22px;height:2px;background:#fff;border-radius:2px}
+    .mobile-nav{display:none;position:fixed;inset:0;background:rgba(6,7,10,.97);backdrop-filter:blur(20px);z-index:99;flex-direction:column;align-items:center;justify-content:center;gap:28px}
+    .mobile-nav.open{display:flex}
+    .mobile-nav a{font:700 26px/1 "Space Grotesk",sans-serif;color:rgba(255,255,255,.7);letter-spacing:-.04em;transition:color .2s}
+    .mobile-nav a:hover{color:#fff}
+    .mobile-close{position:absolute;top:22px;right:26px;background:none;border:none;color:rgba(255,255,255,.5);font-size:26px;cursor:pointer;line-height:1}
+    .btn-primary{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;background:var(--grad);color:var(--black);font-weight:800;font-size:14.5px;border-radius:6px;transition:transform .2s,box-shadow .2s;box-shadow:0 10px 32px rgba(255,93,32,.26)}
+    .btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 44px rgba(255,93,32,.34)}
+    .section-label{display:inline-flex;align-items:center;gap:9px;font-size:11px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--red);margin-bottom:18px}
+    .section-label::before{content:'';width:26px;height:1.5px;background:var(--grad);display:block;flex-shrink:0}
+
+    /* CONVICTION HERO */
+    .page-hero{background:var(--black);padding:132px 0 80px;position:relative;overflow:hidden}
+    .hero-glow{position:absolute;border-radius:50%;filter:blur(130px);pointer-events:none}
+    .hero-glow-a{width:700px;height:700px;background:var(--yellow);opacity:.11;top:-200px;right:-100px}
+    .hero-inner{max-width:1280px;margin:0 auto;padding:0 32px}
+    .breadcrumb{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:700;color:rgba(255,255,255,.3);margin-bottom:48px;letter-spacing:.04em}
+    .breadcrumb a{color:rgba(255,255,255,.3);transition:color .2s}
+    .breadcrumb a:hover{color:rgba(255,255,255,.7)}
+    .breadcrumb span{color:rgba(255,255,255,.18)}
+    .conviction{max-width:920px}
+    .conviction-quote{font:700 clamp(32px,4.8vw,68px)/.92 "Space Grotesk",sans-serif;letter-spacing:-.07em;color:#fff;position:relative;padding-left:32px}
+    .conviction-quote::before{content:'';position:absolute;left:0;top:6px;bottom:6px;width:4px;background:var(--grad);border-radius:999px}
+    .conviction-quote span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .conviction-attr{margin-top:20px;padding-left:32px;color:rgba(255,255,255,.4);font-size:14px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+
+    /* WHAT WE ARE */
+    .what-sec{background:var(--paper2);padding:88px 0}
+    .what-wrap{max-width:1280px;margin:0 auto;padding:0 32px}
+    .what-layout{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+    .what-layout h2{font:700 clamp(30px,3.8vw,52px)/.94 "Space Grotesk",sans-serif;letter-spacing:-.065em;margin-bottom:20px}
+    .body-text{color:#505762;font-size:16px;line-height:1.72;margin-bottom:18px}
+    .body-text strong{color:var(--ink);font-weight:700}
+    .not-list{display:flex;flex-direction:column;gap:0;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+    .not-item{padding:18px 22px;border-bottom:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;gap:20px;background:var(--paper2)}
+    .not-item:last-child{border-bottom:none}
+    .not-bad{color:var(--muted);font-size:14px;text-decoration:line-through;opacity:.7}
+    .not-good{color:var(--ink);font-size:14px;font-weight:600}
+    .not-good::before{content:'→ ';color:var(--orange);font-weight:800}
+
+    /* THE FOUNDING STORY */
+    .story-sec{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:88px 0}
+    .story-wrap{max-width:1280px;margin:0 auto;padding:0 32px}
+    .story-layout{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+    .story-layout h2{font:700 clamp(28px,3.4vw,48px)/.94 "Space Grotesk",sans-serif;letter-spacing:-.065em;margin-bottom:18px}
+    .timeline{display:flex;flex-direction:column;gap:0;position:relative}
+    .timeline::before{content:'';position:absolute;left:18px;top:18px;bottom:18px;width:1px;background:var(--line)}
+    .tl-item{display:grid;grid-template-columns:36px 1fr;gap:16px;padding-bottom:28px;align-items:start}
+    .tl-item:last-child{padding-bottom:0}
+    .tl-dot{width:36px;height:36px;border-radius:50%;background:var(--paper2);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;flex-shrink:0;z-index:1}
+    .tl-dot-inner{width:10px;height:10px;border-radius:50%;background:var(--grad)}
+    .tl-year{font:800 12px/1 "Instrument Sans",sans-serif;letter-spacing:.1em;color:var(--muted);margin-bottom:5px}
+    .tl-event{font:700 15px/1.25 "Space Grotesk",sans-serif;letter-spacing:-.03em;margin-bottom:4px}
+    .tl-detail{color:var(--muted);font-size:13.5px;line-height:1.5}
+
+    /* ECOSYSTEM DEEP DIVE */
+    .eco-sec{background:var(--black);padding:88px 0}
+    .eco-wrap{max-width:1280px;margin:0 auto;padding:0 32px}
+    .eco-header{max-width:680px;margin-bottom:56px}
+    .eco-header h2{font:700 clamp(30px,3.8vw,52px)/.94 "Space Grotesk",sans-serif;letter-spacing:-.065em;color:#fff;margin-bottom:14px}
+    .eco-header h2 span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .eco-header p{color:rgba(255,255,255,.45);font-size:16px;line-height:1.68}
+    .eco-flow{display:flex;flex-direction:column;gap:12px}
+    .eco-row{display:grid;grid-template-columns:200px 1fr auto;gap:20px;align-items:center;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:10px;padding:20px 24px}
+    .eco-svc{font:700 15px/1 "Space Grotesk",sans-serif;color:#fff;letter-spacing:-.03em}
+    .eco-svc-sub{font-size:12.5px;color:rgba(255,255,255,.35);margin-top:3px;font-weight:500}
+    .eco-arrow{color:rgba(255,255,255,.2);font-size:18px;margin:0 8px}
+    .eco-connects{display:flex;gap:8px;flex-wrap:wrap}
+    .eco-tag{padding:4px 10px;border-radius:4px;font-size:11px;font-weight:800;letter-spacing:.05em}
+    .t-y{background:rgba(255,210,28,.12);color:var(--yellow)}
+    .t-o{background:rgba(255,123,26,.12);color:var(--orange)}
+    .t-r{background:rgba(255,38,53,.12);color:var(--red)}
+    .eco-label{font-size:11.5px;color:rgba(255,255,255,.35);text-align:right;font-weight:600;max-width:160px}
+
+    /* APPROACH VALUES */
+    .values-sec{background:var(--paper2);padding:88px 0}
+    .values-wrap{max-width:1280px;margin:0 auto;padding:0 32px}
+    .values-head{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-bottom:56px;align-items:end}
+    .values-head h2{font:700 clamp(28px,3.4vw,48px)/.94 "Space Grotesk",sans-serif;letter-spacing:-.065em}
+    .values-head p{color:var(--muted);font-size:16px;line-height:1.65}
+    .values-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:0;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+    .value-item{padding:32px;border-bottom:1px solid var(--line);background:var(--paper2)}
+    .value-item:nth-child(odd){border-right:1px solid var(--line)}
+    .value-item:nth-last-child(-n+2){border-bottom:none}
+    .value-n{font:800 40px/1 "Space Grotesk",sans-serif;letter-spacing:-.08em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:10px}
+    .value-item h3{font:700 18px/1.12 "Space Grotesk",sans-serif;letter-spacing:-.04em;margin-bottom:9px}
+    .value-item p{color:var(--muted);font-size:14.5px;line-height:1.62}
+
+    /* CTA */
+    .cta-sec{background:var(--paper2);padding:80px 0}
+    .cta-wrap{max-width:1280px;margin:0 auto;padding:0 32px}
+    .cta-box{background:var(--black);border-radius:18px;padding:56px;display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center;position:relative;overflow:hidden}
+    .cta-box::before{content:'';position:absolute;width:500px;height:500px;border-radius:50%;background:var(--yellow);filter:blur(120px);opacity:.07;top:-200px;right:-80px;pointer-events:none}
+    .cta-label{font-size:10.5px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--yellow);margin-bottom:14px}
+    .cta-box h2{font:700 clamp(26px,3.2vw,44px)/.94 "Space Grotesk",sans-serif;letter-spacing:-.065em;color:#fff;margin-bottom:12px;max-width:500px}
+    .cta-box p{color:rgba(255,255,255,.45);font-size:15px;line-height:1.62;max-width:460px}
+    .cta-btns{display:flex;flex-direction:column;gap:10px;align-items:flex-end;flex-shrink:0}
+
+    /* FOOTER */
+    .footer{background:var(--black);border-top:1px solid rgba(255,255,255,.06);padding:60px 0 28px}
+    .footer-wrap{max-width:1280px;margin:0 auto;padding:0 32px}
+    .footer-top{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:44px;margin-bottom:52px}
+    .footer-brand-copy{color:rgba(255,255,255,.34);font-size:13.5px;line-height:1.65;max-width:260px;margin-top:14px}
+    .footer-col h4{font-size:10.5px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.28);margin-bottom:16px}
+    .footer-col ul{list-style:none;display:flex;flex-direction:column;gap:11px}
+    .footer-col ul a{color:rgba(255,255,255,.5);font-size:13.5px;transition:color .2s}
+    .footer-col ul a:hover{color:#fff}
+    .footer-bottom{border-top:1px solid rgba(255,255,255,.06);padding-top:24px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+    .footer-bottom p{color:rgba(255,255,255,.22);font-size:12.5px}
+    .footer-legal{display:flex;gap:20px}
+    .footer-legal a{color:rgba(255,255,255,.22);font-size:12.5px;transition:color .2s}
+    .footer-legal a:hover{color:rgba(255,255,255,.6)}
+
+    @media(max-width:1024px){
+      .what-layout{grid-template-columns:1fr}
+      .story-layout{grid-template-columns:1fr}
+      .eco-row{grid-template-columns:1fr auto}
+      .eco-row .eco-svc{grid-column:1/-1}
+      .values-head{grid-template-columns:1fr}
+      .footer-top{grid-template-columns:1fr 1fr}
+    }
+    @media(max-width:768px){
+      .nav-links{display:none}
+      .nav-toggle{display:flex}
+      .not-item{grid-template-columns:1fr}
+      .eco-row{grid-template-columns:1fr}
+      .eco-label{text-align:left}
+      .values-grid{grid-template-columns:1fr}
+      .value-item:nth-child(odd){border-right:none}
+      .value-item:nth-last-child(-n+2){border-bottom:1px solid var(--line)}
+      .value-item:last-child{border-bottom:none}
+      .cta-box{grid-template-columns:1fr;padding:30px 20px}
+      .cta-btns{align-items:flex-start}
+      .footer-top{grid-template-columns:1fr;gap:32px}
+    }
+    @media(max-width:480px){
+      .hero-inner,.what-wrap,.story-wrap,.eco-wrap,.values-wrap,.cta-wrap,.footer-wrap{padding-left:20px;padding-right:20px}
+      .nav-inner{padding:0 20px}
+    }
+  </style>
+</head>
+<body>
+
+<div class="mobile-nav" id="mobileNav">
+  <button class="mobile-close" onclick="closeMobileNav()">✕</button>
+  <a href="index.html" onclick="closeMobileNav()">Home</a>
+  <a href="services-website-design.html" onclick="closeMobileNav()">Website Design</a>
+  <a href="services-seo-peo.html" onclick="closeMobileNav()">SEO &amp; PEO</a>
+  <a href="services-automation.html" onclick="closeMobileNav()">Automation</a>
+  <a href="pricing.html" onclick="closeMobileNav()">Pricing</a>
+  <a href="blog/index.html" onclick="closeMobileNav()">Blog</a>
+  <a href="about.html" onclick="closeMobileNav()">About</a>
+  <a href="contact.html" class="btn-primary" style="font-size:16px;border-radius:8px" onclick="closeMobileNav()">Start a Project →</a>
+</div>
+
+<nav class="nav" id="mainNav">
+  <div class="nav-inner">
+    <a class="brand" href="index.html" aria-label="BVM Digital home">
+      <svg width="40" height="50" viewBox="0 0 88 108" fill="none" aria-hidden="true">
+        <defs><linearGradient id="lg1" x1="0" y1="0" x2="0" y2="108" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#ffd21c"/><stop offset="48%" stop-color="#ff7b1a"/><stop offset="100%" stop-color="#ff2635"/></linearGradient></defs>
+        <rect x="0" y="4" width="12" height="100" rx="1.5" fill="#ff2635"/>
+        <polyline points="20,8 74,36 20,58 68,82 20,104" stroke="url(#lg1)" stroke-width="11" stroke-linecap="square" stroke-linejoin="miter" fill="none"/>
+      </svg>
+      <span class="brand-text"><strong>BVM</strong><span>Digital</span></span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="services-website-design.html">Website Design</a>
+      <a href="services-seo-peo.html">SEO &amp; PEO</a>
+      <a href="services-automation.html">Automation</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="blog/index.html">Blog</a>
+      <a href="about.html" class="active">About</a>
+      <a href="contact.html" class="nav-cta">Start a Project</a>
+    </div>
+    <button class="nav-toggle" onclick="openMobileNav()" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- CONVICTION HERO -->
+<section class="page-hero" aria-labelledby="conviction-quote">
+  <div class="hero-glow hero-glow-a" aria-hidden="true"></div>
+  <div class="hero-inner">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="index.html">BVM Digital</a>
+      <span aria-hidden="true">→</span>
+      <span aria-current="page">About</span>
+    </nav>
+    <div class="conviction">
+      <blockquote class="conviction-quote" id="conviction-quote">
+        "African businesses don't have a potential problem. They have an <span>infrastructure problem.</span> BVM Digital exists to fix that."
+      </blockquote>
+      <div class="conviction-attr">Collins Lartey &nbsp;·&nbsp; Founder, Bold Vision MultiTech &nbsp;·&nbsp; Accra, Ghana &nbsp;·&nbsp; Est. 2016</div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT WE ARE -->
+<section class="what-sec" aria-labelledby="what-heading">
+  <div class="what-wrap">
+    <div class="what-layout">
+      <div>
+        <div class="section-label" aria-hidden="true">What BVM Digital is</div>
+        <h2 id="what-heading">Not a web agency. Not a consultancy. The digital execution arm of BVM's infrastructure mission.</h2>
+        <p class="body-text">BVM Digital is the client-facing subsidiary through which Bold Vision MultiTech delivers its digital services directly to SMEs across Ghana and Africa. BVM's products (AscendSME, CSBot, Business Brain, AI Social Media Manager) are the platform layer. BVM Digital is the human-delivered service layer that <strong>builds the foundation those products sit on.</strong></p>
+        <p class="body-text">Every BVM Digital engagement is positioned as part of a larger business outcome, not a deliverable. The goal is never to hand over a file. It is to build the digital infrastructure that generates leads, builds trust, and positions a business to compete in an AI-driven market.</p>
+        <p class="body-text">And every client that comes through BVM Digital is a potential AscendSME subscriber, CSBot deployer, and BVM Academy enrolment. <strong>BVM Digital is the door. The ecosystem is what is behind it.</strong></p>
+      </div>
+      <div>
+        <div style="font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:16px">What we are not / What we are instead</div>
+        <div class="not-list" role="list" aria-label="BVM Digital positioning comparison">
+          <div class="not-item" role="listitem">
+            <div class="not-bad">A freelance web design shop</div>
+            <div class="not-good">A strategic digital partner delivering measurable outcomes</div>
+          </div>
+          <div class="not-item" role="listitem">
+            <div class="not-bad">A generic digital marketing agency</div>
+            <div class="not-good">A specialist in the three highest-leverage digital investments for African SMEs</div>
+          </div>
+          <div class="not-item" role="listitem">
+            <div class="not-bad">A tech company selling software</div>
+            <div class="not-good">A service business that uses technology as the vehicle, not the product</div>
+          </div>
+          <div class="not-item" role="listitem">
+            <div class="not-bad">A one-time project vendor</div>
+            <div class="not-good">A long-term partner. The first project is the beginning of the relationship.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOUNDING STORY -->
+<section class="story-sec" aria-labelledby="story-heading">
+  <div class="story-wrap">
+    <div class="story-layout">
+      <div>
+        <div class="section-label" aria-hidden="true">The story behind the work</div>
+        <h2 id="story-heading">Built from the ground up in Accra, since 2016.</h2>
+        <p class="body-text" style="color:#505762">Bold Vision MultiTech was founded in Accra in 2016 with a single conviction: that African businesses do not have a potential problem. They have a systems problem. Over eight years, that conviction has become a solutions group that builds proprietary products, delivers digital services, and is building the continent's business toolkit from the ground up.</p>
+        <p class="body-text" style="color:#505762">Ghana is the proof of concept. Africa is the mission. Every strategy is built for how Ghanaian businesses actually operate: mobile-first, WhatsApp-native, local-search-ready, not imported from a Western market and applied to a different reality.</p>
+      </div>
+      <div>
+        <div class="timeline" role="list" aria-label="BVM founding timeline">
+          <div class="tl-item" role="listitem">
+            <div class="tl-dot" aria-hidden="true"><div class="tl-dot-inner"></div></div>
+            <div><div class="tl-year">2016</div><div class="tl-event">Bold Vision MultiTech founded in Accra</div><div class="tl-detail">The founding conviction: African businesses have an infrastructure problem, not a potential problem.</div></div>
+          </div>
+          <div class="tl-item" role="listitem">
+            <div class="tl-dot" aria-hidden="true"><div class="tl-dot-inner"></div></div>
+            <div><div class="tl-year">2020 – 2022</div><div class="tl-event">AscendSME development begins</div><div class="tl-detail">All-in-one business management platform for African SMEs. The operational layer that generates the Sustainability Score.</div></div>
+          </div>
+          <div class="tl-item" role="listitem">
+            <div class="tl-dot" aria-hidden="true"><div class="tl-dot-inner"></div></div>
+            <div><div class="tl-year">2024</div><div class="tl-event">BVM Digital formalised as digital services arm</div><div class="tl-detail">Three services chosen. Outcome-first positioning established. PEO coined for the African market.</div></div>
+          </div>
+          <div class="tl-item" role="listitem">
+            <div class="tl-dot" aria-hidden="true"><div class="tl-dot-inner"></div></div>
+            <div><div class="tl-year">2025</div><div class="tl-event">AI product suite development</div><div class="tl-detail">CSBot, Business Brain, AI Social Media Manager, and the five free AI wrapper tools launched or in active development.</div></div>
+          </div>
+          <div class="tl-item" role="listitem">
+            <div class="tl-dot" aria-hidden="true"><div class="tl-dot-inner"></div></div>
+            <div><div class="tl-year">2026</div><div class="tl-event">BVM Academy launched. Ecosystem fully connected.</div><div class="tl-detail">Services, products, knowledge, and community: everything a serious African SME needs to grow, in one place.</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ECOSYSTEM DEEP DIVE -->
+<section class="eco-sec" aria-labelledby="eco-heading">
+  <div class="eco-wrap">
+    <div class="eco-header">
+      <div class="section-label" style="color:var(--yellow)" aria-hidden="true">How the ecosystem connects</div>
+      <h2 id="eco-heading">Every BVM Digital service connects directly<br>into the <span>BVM product ecosystem.</span></h2>
+      <p>BVM Digital is not separate from BVM's products. It is the human-delivered entry point that feeds into them. Every project creates data, content, and relationships that deepen the ecosystem connection.</p>
+    </div>
+    <div class="eco-flow" role="list" aria-label="Service to ecosystem connections">
+      <div class="eco-row" role="listitem">
+        <div class="eco-svc">
+          <div>Website Design &amp; Development</div>
+          <div class="eco-svc-sub">Service 01</div>
+        </div>
+        <div class="eco-connects">
+          <span class="eco-tag t-y">AscendSME Shop</span>
+          <span class="eco-tag t-o">CSBot WhatsApp layer</span>
+          <span class="eco-tag t-r">Business Brain PEO embed</span>
+        </div>
+        <div class="eco-label">Website built, then ecosystem activated</div>
+      </div>
+      <div class="eco-row" role="listitem">
+        <div class="eco-svc">
+          <div>SEO &amp; PEO Visibility</div>
+          <div class="eco-svc-sub">Service 02</div>
+        </div>
+        <div class="eco-connects">
+          <span class="eco-tag t-r">Business Brain content</span>
+          <span class="eco-tag t-y">Ghana Business Score baseline</span>
+          <span class="eco-tag t-o">Business Audit Engine</span>
+        </div>
+        <div class="eco-label">Business Brain generates the PEO content automatically</div>
+      </div>
+      <div class="eco-row" role="listitem">
+        <div class="eco-svc">
+          <div>AI Automation Consulting</div>
+          <div class="eco-svc-sub">Service 03</div>
+        </div>
+        <div class="eco-connects">
+          <span class="eco-tag t-y">AscendSME operations</span>
+          <span class="eco-tag t-o">CSBot WhatsApp</span>
+          <span class="eco-tag t-r">BVM Academy AI programme</span>
+        </div>
+        <div class="eco-label">Audits identify which BVM products solve each workflow gap</div>
+      </div>
+      <div class="eco-row" role="listitem">
+        <div class="eco-svc">
+          <div>All BVM Digital Engagements</div>
+          <div class="eco-svc-sub">Every project</div>
+        </div>
+        <div class="eco-connects">
+          <span class="eco-tag t-y">AscendSME trial</span>
+          <span class="eco-tag t-o">BVM Academy enrolment</span>
+          <span class="eco-tag t-r">Case study pipeline</span>
+        </div>
+        <div class="eco-label">At close: ecosystem connection offer, Academy pathway, case study candidate</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- APPROACH VALUES -->
+<section class="values-sec" aria-labelledby="values-heading">
+  <div class="values-wrap">
+    <div class="values-head">
+      <div>
+        <div class="section-label" aria-hidden="true">How we approach the work</div>
+        <h2 id="values-heading">The principles that govern every BVM Digital engagement.</h2>
+      </div>
+      <p>These are not stated values. They are the operating principles that shape every project, every conversation, and every decision BVM Digital makes about what to build and how to deliver it.</p>
+    </div>
+    <div class="values-grid" role="list" aria-label="BVM Digital operating principles">
+      <div class="value-item" role="listitem">
+        <div class="value-n" aria-hidden="true">01</div>
+        <h3>Outcomes before deliverables</h3>
+        <p>A project scoped around results (leads generated, visibility gained, hours recovered) will always produce better work than one scoped around pages delivered or tasks completed. Every engagement starts with defining what success looks like in concrete numbers.</p>
+      </div>
+      <div class="value-item" role="listitem">
+        <div class="value-n" aria-hidden="true">02</div>
+        <h3>No dependency created</h3>
+        <p>Every system BVM Digital builds is handed over with full documentation and training. The goal is for the client to own and operate everything independently. BVM Digital earns ongoing relationships through results, not by making clients dependent on us to keep things running.</p>
+      </div>
+      <div class="value-item" role="listitem">
+        <div class="value-n" aria-hidden="true">03</div>
+        <h3>Africa-first, always</h3>
+        <p>Mobile-first because 77% of traffic is mobile. WhatsApp-native because it is the primary business channel. Priced in GHS because that is the currency businesses operate in. Not a Western framework applied to Ghana. A framework built for Ghana from the start.</p>
+      </div>
+      <div class="value-item" role="listitem">
+        <div class="value-n" aria-hidden="true">04</div>
+        <h3>The ecosystem is the product</h3>
+        <p>BVM Digital is not selling isolated services. Every engagement connects the client to AscendSME, Business Brain, CSBot, and the Academy. The full suite that turns a business into one that runs properly, gets found, and becomes investment-ready.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-sec" aria-labelledby="cta-heading">
+  <div class="cta-wrap">
+    <div class="cta-box">
+      <div>
+        <div class="cta-label">Start the conversation</div>
+        <h2 id="cta-heading">Tell us about your business. We will show you what to build first.</h2>
+        <p>Begin with a free digital audit. 15 minutes. A specific conversation about where your business stands and what fixing the gaps is worth in concrete numbers.</p>
+      </div>
+      <div class="cta-btns">
+        <a class="btn-primary" href="contact.html" style="white-space:nowrap">Start a project →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-wrap">
+    <div class="footer-top">
+      <div>
+        <a class="brand" href="index.html" aria-label="BVM Digital home">
+          <svg width="32" height="40" viewBox="0 0 88 108" fill="none" aria-hidden="true">
+            <defs><linearGradient id="lg2" x1="0" y1="0" x2="0" y2="108" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#ffd21c"/><stop offset="48%" stop-color="#ff7b1a"/><stop offset="100%" stop-color="#ff2635"/></linearGradient></defs>
+            <rect x="0" y="4" width="12" height="100" rx="1.5" fill="#ff2635"/>
+            <polyline points="20,8 74,36 20,58 68,82 20,104" stroke="url(#lg2)" stroke-width="11" stroke-linecap="square" stroke-linejoin="miter" fill="none"/>
+          </svg>
+          <span class="brand-text"><strong>BVM</strong><span>Digital</span></span>
+        </a>
+        <p class="footer-brand-copy">The digital execution arm of Bold Vision MultiTech. Building presence, visibility, and automation infrastructure for serious African businesses since 2016.</p>
+      </div>
+      <nav class="footer-col"><h4>Services</h4><ul><li><a href="services-website-design.html">Website Design &amp; Development</a></li><li><a href="services-seo-peo.html">SEO &amp; PEO Visibility</a></li><li><a href="services-automation.html">AI Automation Consulting</a></li></ul></nav>
+      <nav class="footer-col"><h4>Company</h4><ul><li><a href="about.html">About BVM Digital</a></li><li><a href="contact.html">Start a Project</a></li><li><a href="https://b-vm.com" target="_blank" rel="noopener">Bold Vision MultiTech</a></li><li><a href="https://score.b-vm.com" target="_blank" rel="noopener">Free Digital Audit</a></li></ul></nav>
+      <nav class="footer-col"><h4>BVM Ecosystem</h4><ul><li><a href="https://ascendsme.africa" target="_blank" rel="noopener">AscendSME</a></li><li><a href="https://b-vm.com" target="_blank" rel="noopener">CSBot</a></li><li><a href="https://b-vm.com" target="_blank" rel="noopener">Business Brain</a></li><li><a href="https://b-vm.com" target="_blank" rel="noopener">BVM Academy</a></li></ul></nav>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Bold Vision MultiTech · BVM Digital · Accra, Ghana</p>
+      <div class="footer-legal"><a href="#">Privacy</a><a href="#">Terms</a></div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('mainNav');
+  window.addEventListener('scroll', () => { nav.classList.toggle('scrolled', window.scrollY > 48); }, { passive: true });
+  function openMobileNav() { document.getElementById('mobileNav').classList.add('open'); document.body.style.overflow = 'hidden'; }
+  function closeMobileNav() { document.getElementById('mobileNav').classList.remove('open'); document.body.style.overflow = ''; }
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMobileNav(); });
+</script>
+</body>
+</html>
