@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Start a Project | BVM Digital, Accra Ghana</title>
-  <meta name="description" content="Start a project with BVM Digital. Book a strategy call, run the free Ghana Business Score audit, or message us directly on WhatsApp. Digital infrastructure for serious African businesses."/>
-  <meta property="og:title" content="Start a Project with BVM Digital"/>
-  <meta property="og:description" content="Tell us about your business. We will identify whether your next move is presence, visibility, automation, or all three, and show you what it is worth."/>
+  <title>Contact us | BVM Digital, Accra Ghana</title>
+  <meta name="description" content="Contact BVM Digital in Accra. Project enquiries, proposals and questions go to business@b-vm.com."/>
+  <meta property="og:title" content="Contact us | BVM Digital"/>
+  <meta property="og:description" content="Write to business@b-vm.com about a website, social media, search visibility or automation."/>
   <meta name="robots" content="index, follow"/>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,9 +18,9 @@
     "mainEntity": {
       "@type": "ProfessionalService",
       "name": "BVM Digital",
-      "telephone": "+233XXXXXXXXX",
+      "email": "business@b-vm.com",
       "address": {"@type": "PostalAddress", "addressLocality": "Accra", "addressCountry": "GH"},
-      "contactPoint": {"@type": "ContactPoint", "contactType": "Business Enquiry", "availableLanguage": "English"}
+      "contactPoint": {"@type": "ContactPoint", "email": "business@b-vm.com", "contactType": "Business Enquiry", "areaServed": "GH", "availableLanguage": "English"}
     }
   }
   </script>
@@ -43,8 +43,8 @@
     .brand{display:flex;align-items:center;gap:12px;flex-shrink:0}
     .brand-text strong{display:block;font:700 24px/1 "Space Grotesk",sans-serif;letter-spacing:.06em;color:#fff}
     .brand-text span{display:block;font-size:9.5px;font-weight:700;letter-spacing:.46em;color:rgba(255,255,255,.45);text-transform:uppercase;margin-top:2px}
-    .nav-links{display:flex;align-items:center;gap:30px}
-    .nav-links a{font-size:13.5px;font-weight:600;color:rgba(255,255,255,.65);transition:color .2s}
+    .nav-links{display:flex;align-items:center;gap:16px}
+    .nav-links a{font-size:13px;font-weight:600;color:rgba(255,255,255,.65);transition:color .2s}
     .nav-links a:hover,.nav-links a.active{color:#fff}
     .nav-cta{background:var(--grad);color:var(--black) !important;padding:10px 18px;border-radius:6px;font-weight:800 !important;font-size:13px !important;transition:opacity .2s,transform .2s !important}
     .nav-cta:hover{opacity:.9;transform:translateY(-1px)}
@@ -77,21 +77,22 @@
     .form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
     .field{display:flex;flex-direction:column;gap:6px}
     .field label{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
-    .field input,.field textarea,.field select{width:100%;padding:14px 16px;border:1px solid var(--line);border-radius:8px;background:var(--paper2);color:var(--ink);font-family:"Instrument Sans",sans-serif;font-size:15px;font-weight:500;transition:border-color .2s,box-shadow .2s;outline:none;-webkit-appearance:none;appearance:none}
+    .field input,.field textarea,.field select{width:100%;padding:14px 16px;border:1px solid var(--line);border-radius:8px;background:var(--paper2);color:var(--ink);font-family:"Instrument Sans",sans-serif;font-size:16px;font-weight:500;transition:border-color .2s,box-shadow .2s;outline:none;-webkit-appearance:none;appearance:none}
     .field input:focus,.field textarea:focus,.field select:focus{border-color:var(--orange);box-shadow:0 0 0 3px rgba(255,123,26,.1)}
     .field input::placeholder,.field textarea::placeholder{color:#bbb;font-weight:400}
     .field textarea{resize:vertical;min-height:100px;line-height:1.5}
     .field select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%236b7078' stroke-width='2'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:40px;cursor:pointer}
 
     /* Service selector */
-    .service-opts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+    .service-opts{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+    .svc-opt input:focus-visible + label{outline:2px solid var(--orange);outline-offset:2px}
     .svc-opt{position:relative}
     .svc-opt input[type=checkbox]{position:absolute;opacity:0;width:0;height:0}
     .svc-opt label{display:flex;flex-direction:column;gap:4px;padding:14px;border:1.5px solid var(--line);border-radius:8px;cursor:pointer;transition:border-color .2s,background .2s}
     .svc-opt label:hover{border-color:rgba(255,123,26,.35)}
     .svc-opt input:checked + label{border-color:var(--orange);background:rgba(255,123,26,.05)}
-    .svc-opt-name{font-size:13px;font-weight:700;color:var(--ink)}
-    .svc-opt-desc{font-size:11.5px;color:var(--muted);line-height:1.3}
+    .svc-opt-name{font-size:15px;font-weight:700;color:var(--ink)}
+    .svc-opt-desc{font-size:14px;color:var(--muted);line-height:1.35}
 
     /* Budget selector */
     .budget-opts{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
@@ -169,20 +170,40 @@
       .page-inner,.footer-wrap{padding-left:20px;padding-right:20px}
       .nav-inner{padding:0 20px}
     }
-  </style>
+@media(max-height:760px){.mobile-nav{gap:14px}.mobile-nav a{font-size:22px}}
+
+.nav-drop{position:relative;display:flex;align-items:center}
+.nav-services{background:none;border:0;color:rgba(255,255,255,.65);font:600 13px/1 "Instrument Sans",system-ui,sans-serif;cursor:pointer;min-height:44px;padding:0 2px;display:inline-flex;align-items:center;gap:6px}
+.nav-services:hover,.nav-services[aria-expanded=true],.nav-services.active{color:#fff}
+.nav-services svg{width:10px;height:10px;display:block}
+.nav-menu{position:absolute;top:100%;left:-12px;min-width:230px;background:#0c0d12;border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:8px;z-index:130}
+.nav-menu[hidden]{display:none !important}
+.nav-menu a{display:flex;align-items:center;min-height:44px;padding:0 12px;border-radius:8px;color:rgba(255,255,255,.8) !important;font-size:15px !important}
+.nav-menu a:hover,.nav-menu a.active{background:rgba(255,255,255,.06);color:#fff !important}
+.mobile-label{font:800 11px/1 "Instrument Sans",sans-serif;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.4)}
+.mobile-nav.open{overflow-y:auto;padding:84px 24px 32px}
+.mobile-nav a{min-height:44px}
+.mobile-nav a.sub{font-size:20px;font-weight:600;color:rgba(255,255,255,.62);min-height:44px;display:flex;align-items:center}
+.nav-toggle{min-width:44px;min-height:44px;align-items:center;justify-content:center}
+.mobile-nav a.nav-cta{min-height:44px;display:inline-flex;align-items:center}
+.mobile-close{min-width:44px;min-height:44px}
+
+</style>
 </head>
 <body>
 
 <div class="mobile-nav" id="mobileNav">
   <button class="mobile-close" onclick="closeMobileNav()">✕</button>
   <a href="index.html" onclick="closeMobileNav()">Home</a>
-  <a href="services-website-design.html" onclick="closeMobileNav()">Website Design</a>
-  <a href="services-seo-peo.html" onclick="closeMobileNav()">SEO &amp; PEO</a>
-  <a href="services-automation.html" onclick="closeMobileNav()">Automation</a>
+  <span class="mobile-label">Services</span>
+  <a class="sub" href="services-website-design.html" onclick="closeMobileNav()">Website Design</a>
+  <a class="sub" href="services-seo-peo.html" onclick="closeMobileNav()">SEO &amp; PEO</a>
+  <a class="sub" href="services-automation.html" onclick="closeMobileNav()">Automation</a>
+  <a class="sub" href="services-social-media.html" onclick="closeMobileNav()">Social Media</a>
   <a href="pricing.html" onclick="closeMobileNav()">Pricing</a>
   <a href="blog/index.html" onclick="closeMobileNav()">Blog</a>
-  <a href="about.html" onclick="closeMobileNav()">About</a>
-  <a href="contact.html" class="nav-cta" style="background:var(--grad);color:var(--black);padding:12px 20px;border-radius:6px;font-weight:800" onclick="closeMobileNav()">Start a Project</a>
+  <a href="about.html" onclick="closeMobileNav()">About</a><a href="careers.html" onclick="closeMobileNav()">Careers</a>
+  <a href="contact.html" class="nav-cta" style="background:var(--grad);color:var(--black);padding:12px 20px;border-radius:6px;font-weight:800" onclick="closeMobileNav()">Contact us</a>
 </div>
 
 <nav class="nav" id="mainNav">
@@ -197,13 +218,19 @@
     </a>
     <div class="nav-links">
       <a href="index.html">Home</a>
-      <a href="services-website-design.html">Website Design</a>
-      <a href="services-seo-peo.html">SEO &amp; PEO</a>
-      <a href="services-automation.html">Automation</a>
+      <div class="nav-drop" role="listitem">
+        <button type="button" class="nav-services" aria-expanded="false" aria-haspopup="true">Services <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+        <div class="nav-menu" hidden>
+          <a href="services-website-design.html">Website Design</a>
+        <a href="services-seo-peo.html">SEO &amp; PEO</a>
+        <a href="services-automation.html">Automation</a>
+        <a href="services-social-media.html">Social Media</a>
+        </div>
+      </div>
       <a href="pricing.html">Pricing</a>
       <a href="blog/index.html">Blog</a>
-      <a href="about.html">About</a>
-      <a href="contact.html" class="nav-cta active">Start a Project</a>
+      <a href="about.html">About</a><a href="careers.html">Careers</a>
+      <a href="contact.html" class="nav-cta active">Contact us</a>
     </div>
     <button class="nav-toggle" onclick="openMobileNav()" aria-label="Open menu">
       <span></span><span></span><span></span>
@@ -216,14 +243,14 @@
     <nav class="breadcrumb" aria-label="Breadcrumb">
       <a href="index.html">BVM Digital</a>
       <span aria-hidden="true">→</span>
-      <span aria-current="page">Start a Project</span>
+      <span aria-current="page">Contact us</span>
     </nav>
 
     <div class="contact-layout">
       <!-- FORM SIDE -->
       <div class="form-side">
-        <h1>Tell us about<br>your <span>business.</span></h1>
-        <p>We will identify whether your next move is a website, visibility, automation, or all three, and show you what each one is worth in concrete numbers. A genuine conversation about your business.</p>
+        <h1>Contact us.</h1>
+        <p>Every enquiry comes to <a href="mailto:business@b-vm.com" style="font-weight:800;border-bottom:1.5px solid var(--ink)">business@b-vm.com</a>. Tell us about the business and which service you need. We reply by email within one business day.</p>
 
         <!-- FORM -->
         <form class="contact-form" id="contactForm" novalidate aria-label="Project enquiry form">
@@ -239,8 +266,13 @@
           </div>
 
           <div class="field">
-            <label for="whatsapp">Your WhatsApp number</label>
-            <input type="tel" id="whatsapp" name="whatsapp" placeholder="e.g. +233 24 000 0000" autocomplete="tel" required/>
+            <label for="email">Your email</label>
+            <input type="email" id="email" name="email" placeholder="Where should we reply?" autocomplete="email" required/>
+          </div>
+
+          <div class="field">
+            <label for="whatsapp">WhatsApp number, if you want a call back</label>
+            <input type="tel" id="whatsapp" name="whatsapp" placeholder="e.g. +233 24 000 0000" autocomplete="tel"/>
           </div>
 
           <div class="field">
@@ -251,6 +283,13 @@
           <div class="field">
             <label>Which services are you interested in?</label>
             <div class="service-opts" role="group" aria-label="Service selection">
+              <div class="svc-opt">
+                <input type="checkbox" id="svc-social" name="service_social" value="social"/>
+                <label for="svc-social">
+                  <span class="svc-opt-name">Social Media</span>
+                  <span class="svc-opt-desc">Management, content, campaigns</span>
+                </label>
+              </div>
               <div class="svc-opt">
                 <input type="checkbox" id="svc-web" name="service_web" value="website"/>
                 <label for="svc-web">
@@ -279,6 +318,7 @@
             <label>What is your biggest digital challenge right now?</label>
             <select name="challenge" aria-label="Biggest digital challenge">
               <option value="" disabled selected>Choose the one that fits most</option>
+              <option value="social_inconsistent">Our social media is inconsistent, or it is not bringing enquiries</option>
               <option value="no_website">We don't have a website or ours is outdated</option>
               <option value="not_found">Customers can't find us on Google</option>
               <option value="no_leads">Our website gets traffic but generates no leads</option>
@@ -318,9 +358,9 @@
 
           <div class="form-submit">
             <button type="submit" class="btn-submit" id="submitBtn">
-              Send my enquiry →
+              Email my enquiry
             </button>
-            <p class="form-note">We respond within 1 business day via WhatsApp. Your information is never shared with third parties.</p>
+            <p class="form-note">This opens an email to business@b-vm.com. Send it from your mail app. We do not pass your details to anyone else.</p>
           </div>
         </form>
 
@@ -329,20 +369,17 @@
           <div class="success-icon" aria-hidden="true">
             <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
           </div>
-          <h2>Your enquiry is in.</h2>
-          <p>We will reach out on WhatsApp within 1 business day to set up a conversation. In the meantime, you can run your free digital audit at score.b-vm.com.</p>
+          <h2>Your email is ready to send.</h2>
+          <p>It is addressed to business@b-vm.com. Send it from your mail app and we will reply within one business day. If the app did not open, write to us directly at that address.</p>
         </div>
       </div>
 
       <!-- SIDEBAR -->
       <aside class="contact-sidebar" aria-label="Alternative contact options">
         <div class="sidebar-card wa-card">
-          <h3>Prefer to message directly?</h3>
-          <p>Send us a WhatsApp message with your business name and what you are looking to build. We will respond the same day.</p>
-          <a class="btn-wa" href="https://wa.me/233XXXXXXXXX?text=Hi%2C%20I%20found%20BVM%20Digital%20and%20would%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener noreferrer">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-            Message on WhatsApp
-          </a>
+          <h3>Write to us directly</h3>
+          <p>Proposals, questions and new projects all come to the same address.</p>
+          <a class="btn-wa" href="mailto:business@b-vm.com" style="background:var(--grad);color:var(--black)">business@b-vm.com</a>
         </div>
 
         <div class="sidebar-card audit-card">
@@ -357,7 +394,7 @@
         <div class="sidebar-card info-card">
           <h3>What happens next</h3>
           <ul>
-            <li>We review your enquiry and reach out on WhatsApp within 1 business day</li>
+            <li>We read what arrives at business@b-vm.com and reply within 1 business day</li>
             <li>We schedule a 30 to 45 minute discovery call. No pitch, just questions about your business.</li>
             <li>We run a digital gap analysis and identify your highest-impact first move</li>
             <li>We send a specific proposal with clear pricing and expected outcomes</li>
@@ -384,8 +421,8 @@
         </a>
         <p class="footer-brand-copy">The digital execution arm of Bold Vision MultiTech. Building presence, visibility, and automation infrastructure for serious African businesses since 2016.</p>
       </div>
-      <nav class="footer-col"><h4>Services</h4><ul><li><a href="services-website-design.html">Website Design &amp; Development</a></li><li><a href="services-seo-peo.html">SEO &amp; PEO Visibility</a></li><li><a href="services-automation.html">AI Automation Consulting</a></li></ul></nav>
-      <nav class="footer-col"><h4>Company</h4><ul><li><a href="about.html">About BVM Digital</a></li><li><a href="contact.html">Start a Project</a></li><li><a href="https://b-vm.com" target="_blank" rel="noopener">Bold Vision MultiTech</a></li><li><a href="https://score.b-vm.com" target="_blank" rel="noopener">Free Digital Audit</a></li></ul></nav>
+      <nav class="footer-col"><h4>Services</h4><ul><li><a href="services-website-design.html">Website Design &amp; Development</a></li><li><a href="services-seo-peo.html">SEO &amp; PEO Visibility</a></li><li><a href="services-automation.html">AI Automation Consulting</a></li><li><a href="services-social-media.html">Social Media Management &amp; Campaigns</a></li></ul></nav>
+      <nav class="footer-col"><h4>Company</h4><ul><li><a href="about.html">About BVM Digital</a></li><li><a href="careers.html">Careers</a></li><li><a href="contact.html">Contact us</a></li><li><a href="https://b-vm.com" target="_blank" rel="noopener">Bold Vision MultiTech</a></li><li><a href="https://score.b-vm.com" target="_blank" rel="noopener">Free Digital Audit</a></li></ul></nav>
       <nav class="footer-col"><h4>BVM Ecosystem</h4><ul><li><a href="https://ascendsme.africa" target="_blank" rel="noopener">AscendSME</a></li><li><a href="https://b-vm.com" target="_blank" rel="noopener">CSBot</a></li><li><a href="https://b-vm.com" target="_blank" rel="noopener">Business Brain</a></li><li><a href="https://b-vm.com" target="_blank" rel="noopener">BVM Academy</a></li></ul></nav>
     </div>
     <div class="footer-bottom">
@@ -403,19 +440,70 @@
   document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMobileNav(); });
 
   // Form submission
+  const serviceParam = new URLSearchParams(window.location.search).get('service');
+  const serviceFields = { social: 'svc-social', website: 'svc-web', seo: 'svc-seo', automation: 'svc-auto' };
+  if (serviceFields[serviceParam]) {
+    const chosen = document.getElementById(serviceFields[serviceParam]);
+    if (chosen) chosen.checked = true;
+  }
+
   document.getElementById('contactForm').addEventListener('submit', function(e) {
     e.preventDefault();
-    const btn = document.getElementById('submitBtn');
-    btn.textContent = 'Sending...';
-    btn.disabled = true;
-
-    // Simulate submission — replace with real form endpoint (Formspree, Netlify Forms, etc.)
-    setTimeout(() => {
-      document.getElementById('contactForm').style.display = 'none';
-      document.getElementById('successMsg').classList.add('show');
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    }, 1200);
+    if (!this.checkValidity()) {
+      this.reportValidity();
+      return;
+    }
+    const data = new FormData(this);
+    const services = [...this.querySelectorAll('input[type=checkbox]:checked')].map(i => i.labels && i.labels[0] ? i.labels[0].innerText.replace(/\s+/g, ' ').trim() : i.value);
+    const lines = [
+      'Business: ' + (data.get('business_name') || ''),
+      'Name: ' + (data.get('contact_name') || ''),
+      'Email: ' + (data.get('email') || ''),
+      'WhatsApp: ' + (data.get('whatsapp') || ''),
+      'Offers: ' + (data.get('business_type') || ''),
+      'Services: ' + (services.join('; ') || ''),
+      'Challenge: ' + (data.get('challenge') || ''),
+      'Budget: ' + (data.get('budget') || ''),
+      '',
+      data.get('message') || ''
+    ];
+    const subject = 'Enquiry from ' + (data.get('business_name') || 'the website');
+    window.location.href = 'mailto:business@b-vm.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(lines.join('\n'));
+    document.getElementById('successMsg').classList.add('show');
+    this.style.display = 'none';
   });
 </script>
+
+<script>
+document.querySelectorAll('.nav-services').forEach(function(btn){
+  var menu = btn.parentElement.querySelector('.nav-menu');
+  btn.addEventListener('click', function(e){
+    e.stopPropagation();
+    var open = btn.getAttribute('aria-expanded') === 'true';
+    document.querySelectorAll('.nav-services').forEach(function(other){
+      other.setAttribute('aria-expanded','false');
+      var m = other.parentElement.querySelector('.nav-menu');
+      if (m) m.hidden = true;
+    });
+    if (!open){ btn.setAttribute('aria-expanded','true'); menu.hidden = false; }
+  });
+});
+document.addEventListener('click', function(){
+  document.querySelectorAll('.nav-services').forEach(function(btn){
+    btn.setAttribute('aria-expanded','false');
+    var m = btn.parentElement.querySelector('.nav-menu');
+    if (m) m.hidden = true;
+  });
+});
+document.addEventListener('keydown', function(e){
+  if (e.key !== 'Escape') return;
+  document.querySelectorAll('.nav-services').forEach(function(btn){
+    btn.setAttribute('aria-expanded','false');
+    var m = btn.parentElement.querySelector('.nav-menu');
+    if (m) m.hidden = true;
+  });
+});
+</script>
+
 </body>
 </html>
